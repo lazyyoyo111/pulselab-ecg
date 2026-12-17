@@ -1,0 +1,21 @@
+{
+  "name": "pulselab-ecg",
+  "version": "3.0.0",
+  "private": true,
+  "description": "An offline interactive ECG learning and heartbeat detector workbench.",
+  "license": "MIT",
+  "engines": { "node": ">=22.8" },
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/engine.test.js tests/validation.test.js tests/v3.test.js",
+    "validate:ai": "node scripts/cross-validation.js",
+    "test:browser": "node tests/browser.cjs && node tests/intake.cjs && node tests/offline.cjs && node tests/first-visit.cjs && node tests/v3.cjs && node tests/files.cjs",
+    "train:deep": "node scripts/cohort.js && python scripts/deep.py && node scripts/projection.js && python scripts/export_models.py",
+    "benchmark": "node scripts/reproduce.js",
+    "benchmark:robust": "node scripts/robust-benchmark.js",
+    "research": "node scripts/research.js",
+    "atlas": "node scripts/atlas.js",
+    "verify:data": "node ../心电数据备份/验证备份.js && node scripts/verify-sources.js",
+    "test:contrast": "node tests/contrast.cjs",
+    "pack:offline": "python scripts/package_offline.py"
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "license": "ODC-BY-1.0",
+  "files": [
+    {
+      "file": "原始记录/mitdb/100.hea",
+      "bytes": 143,
+      "sha256": "60ebc904c7bf3e04d142638d3fd5c903e8dc9f10f1ea3264e07926aa089ee75e",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/100.hea"
+    },
+    {
+      "file": "原始记录/mitdb/100.dat",
+      "bytes": 1950000,
+      "sha256": "b2ea3c250e56e48f4b7b90697832b8ecd1afa1e0bb31f2dcfea4ed6e1075a639",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/100.dat"
+    },
+    {
+      "file": "原始记录/mitdb/100.atr",
+      "bytes": 4558,
+      "sha256": "8d8a5349fb16638ebbf649f1779d12e96d91b736b2aafe59db43719ae583d471",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/100.atr"
+    },
+    {
+      "file": "原始记录/mitdb/101.hea",
+      "bytes": 131,
+      "sha256": "d5f02fbe8673fa05465442191b98ca0d28a1670e7ef0e83fb9ef8723113a311c",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/101.hea"
+    },
+    {
+      "file": "原始记录/mitdb/101.dat",
+      "bytes": 1950000,
+      "sha256": "698d1ea6f472d23ca50317c72c96cda2698badd8578220ed0380cdf241e39006",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/101.dat"
+    },
+    {
+      "file": "原始记录/mitdb/101.atr",
+      "bytes": 3768,
+      "sha256": "441cdd6486cfdf4c53e344d1048ab81296773e7058d53069022adc68543a0663",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/101.atr"
+    },
+    {
+      "file": "原始记录/mitdb/118.hea",
+      "bytes": 167,
+      "sha256": "48a3d0c4e7742ca0e39a2cbb3ea5142a4d41261adbd0bb25651e0fcd9c6aef2b",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/118.hea"
+    },
+    {
+      "file": "原始记录/mitdb/118.dat",
+      "bytes": 1950000,
+      "sha256": "66ea4b70b7d64abd0f49089ae1b8f0f577664c46e5b29ac23b291934e063df15",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/118.dat"
+    },
+    {
+      "file": "原始记录/mitdb/118.atr",
+      "bytes": 4622,
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/118.atr"
+    },
+    {
+      "file": "原始记录/mitdb/105.hea",
+      "bytes": 258,
+      "sha256": "9a024eebf8e9baf630308815e689d7e3eab471ab0069db6aded127c396418d48",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/105.hea"
+    },
+    {
+      "file": "原始记录/mitdb/105.dat",
+      "bytes": 1950000,
+      "sha256": "fcd0153dfea69c749194bb73de7db124588857cfa2f6aecb72754894c8afde02",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/105.dat"
+    },
+    {
+      "file": "原始记录/mitdb/105.atr",
+      "bytes": 5638,
+      "sha256": "278d534c1ad952a6d41db963b6b2b00be070d8dd5fa66545caa5c18edcc36497",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/105.atr"
+    },
+    {
+      "file": "原始记录/mitdb/119.hea",
+      "bytes": 158,
+      "sha256": "658f01382d7280a06e2f4c06363569d477394a6898c69ee788bb383f6092df63",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/119.hea"
+    },
+    {
+      "file": "原始记录/mitdb/119.dat",
+      "bytes": 1950000,
+      "sha256": "02a286a28e69b441568add915f16a2856b22bab893bf8729ee9654411ed3a5aa",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/119.dat"
+    },
+    {
+      "file": "原始记录/mitdb/119.atr",
+      "bytes": 4812,
+      "sha256": "fd919c8ea20eed4a22fb37984977f30ce48d382eefd2d90934bf947a88e0fd7b",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/119.atr"
+    },
+    {
+      "file": "原始记录/mitdb/208.hea",
+      "bytes": 308,
+      "sha256": "5a27efda1bea972440a0b5f40a1c322898693e9602d5ce4722fe750b7dea46e9",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/208.hea"
+    },
+    {
+      "file": "原始记录/mitdb/208.dat",
+      "bytes": 1950000,
+      "sha256": "22873623623c44ee413a5b60cacb15d4af2723734836fb3ae45d9ff96bdb36e7",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/208.dat"
+    },
+    {
+      "file": "原始记录/mitdb/208.atr",
+      "bytes": 8578,
+      "sha256": "33878519ee34d00cb233fdb15b11c2b8da0b0aea2e643d31b07105cc3392edf4",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/208.atr"
+    },
+    {
+      "file": "原始记录/nstdb/118e24.hea",
+      "bytes": 176,
+      "sha256": "87773e0313f872a4e13ef3fe5a6ff314080fc843baa11d99f8218e5e413d1cee",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e24.hea"
+    },
+    {
+      "file": "原始记录/nstdb/118e24.dat",
+      "bytes": 1950000,
+      "sha256": "fe313df01e72c7134cc1caee92394d02966569ac4ef6f5cc571a4cd70d94d78c",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e24.dat"
+    },
+    {
+      "file": "原始记录/nstdb/118e24.atr",
+      "bytes": 4622,
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e24.atr"
+    },
+    {
+      "file": "原始记录/nstdb/118e12.hea",
+      "bytes": 177,
+      "sha256": "3d4bb4b96d47a7b3900bf2207eefbe9f1e294901dcbddbb470ae190fb7f1b0b4",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e12.hea"
+    },
+    {
+      "file": "原始记录/nstdb/118e12.dat",
+      "bytes": 1950000,
+      "sha256": "7d25e59e68400aa40b435caed153b32f0333f2445f2f21d7409c612c0dc3761c",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e12.dat"
+    },
+    {
+      "file": "原始记录/nstdb/118e12.atr",
+      "bytes": 4622,
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e12.atr"
+    },
+    {
+      "file": "原始记录/nstdb/118e06.hea",
+      "bytes": 175,
+      "sha256": "97a7042b0c23d63adab1106f7d47882e915c7c1db6e7ee2519367e3e55cb3b6f",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e06.hea"
+    },
+    {
+      "file": "原始记录/nstdb/118e06.dat",
+      "bytes": 1950000,
+      "sha256": "ac6848a54bcdb05a3bf8266cca7970d97f8575334ec6e28bdd88b6d24e568ff1",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e06.dat"
+    },
+    {
+      "file": "原始记录/nstdb/118e06.atr",
+      "bytes": 4622,
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e06.atr"
+    },
+    {
+      "file": "原始记录/nstdb/118e00.hea",
+      "bytes": 173,
+      "sha256": "9317736e3a91040d35a94e1ccb188ccea59f7f9dd2331b40df52fe9f19a79c45",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e00.hea"
+    },
+    {
+      "file": "原始记录/nstdb/118e00.dat",
+      "bytes": 2600000,
+      "sha256": "e4174f9def17dff5a3520e14425b70a66b51c596b568bec52c193471f30c64d3",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e00.dat"
+    },
+    {
+      "file": "原始记录/nstdb/118e00.atr",
+      "bytes": 4622,
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "comparedWithOfficialSha256": false,
+      "source": "https://archive.physionet.org/physiobank/database/nstdb/118e00.atr"
+    },
+    {
+      "file": "浏览器片段/100-参考.csv",
+      "bytes": 794,
+      "sha256": "0d87256ab0631c76a65f7916bdc149f6f1b0f2dde22ebde1ff91648bf88714da",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/100-波形.csv",
+      "bytes": 358554,
+      "sha256": "3f645e3b21951de7c8e877c938b4f5bad0df49e72e238b8c7f3244058b24a3f3",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/105-参考.csv",
+      "bytes": 881,
+      "sha256": "7b796aa71092b3d669116f60e291ed296656748b7b3dd06eef94250d7b5a152f",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/105-波形.csv",
+      "bytes": 349343,
+      "sha256": "0805ad401d906138fb7caec68b7d014fb541c38dd054e9f5d5299efc4c766b95",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/118-参考.csv",
+      "bytes": 779,
+      "sha256": "bd33b29cab734dc27c1ced1e36bfaa00a932a65f13b9ba279b8a031a4485471a",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/118-波形.csv",
+      "bytes": 358723,
+      "sha256": "f8c1d0206f1b71cb0404c363268cd8defb6030c4a7f10d70a4f719f3b65dc341",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/118e00-参考.csv",
+      "bytes": 779,
+      "sha256": "bd33b29cab734dc27c1ced1e36bfaa00a932a65f13b9ba279b8a031a4485471a",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/118e00-波形.csv",
+      "bytes": 359996,
+      "sha256": "bda362051b5937af361d3a0ec1f2efaf463e3396a2d2b40b01eaf602063d5776",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/118e06-参考.csv",
+      "bytes": 779,
+      "sha256": "bd33b29cab734dc27c1ced1e36bfaa00a932a65f13b9ba279b8a031a4485471a",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/118e06-波形.csv",
+      "bytes": 359307,
+      "sha256": "003901fef0ee3ad3993a12419465c83c4ca5df3ca5f0bfdecd77f660ee9bfe91",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/118e12-参考.csv",
+      "bytes": 779,
+      "sha256": "bd33b29cab734dc27c1ced1e36bfaa00a932a65f13b9ba279b8a031a4485471a",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/118e12-波形.csv",
+      "bytes": 359307,
+      "sha256": "df3ca5880d3b4d098fb4baf1fa69c6004f8b5b341851b8008b8d673085887182",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/118e24-参考.csv",
+      "bytes": 779,
+      "sha256": "bd33b29cab734dc27c1ced1e36bfaa00a932a65f13b9ba279b8a031a4485471a",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/118e24-波形.csv",
+      "bytes": 359307,
+      "sha256": "785f924d8fa3a9e309a5d83582e3d58cadb14c0eba1623dc99086dd1baa4925d",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/119-参考.csv",
+      "bytes": 696,
+      "sha256": "2e81d88dbc302918f7b5939e273de0bd44a438701f3e3e496e537964f332b849",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/119-波形.csv",
+      "bytes": 358231,
+      "sha256": "441965000d9d554158323beb1c13c708182ffd83957ddfbb0d21d9ed2932cc82",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/208-参考.csv",
+      "bytes": 1102,
+      "sha256": "a09d932bb5d6054d2c36063fca77bfc02101fee9acfc1804d579c84e83c8eaa2",
+      "derived": true
+    },
+    {
+      "file": "浏览器片段/208-波形.csv",
+      "bytes": 348104,
+      "sha256": "1df7d9a8de65a9046723e77092ab421c3f01a5c707c45968a54a605f6704510c",
+      "derived": true
+    }
+  ]
+}

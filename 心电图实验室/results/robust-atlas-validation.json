@@ -1,0 +1,107 @@
+{
+  "generatedAt": "2026-12-14T12:37:36.816Z",
+  "dataset": "MIT-BIH 88 locally stored 36-second two-lead excerpts",
+  "clipCount": 88,
+  "referenceBeats": 3872,
+  "toleranceMs": 150,
+  "atSensitivity50": [
+    {
+      "method": "adaptive",
+      "sensitivity": 50,
+      "tp": 3806,
+      "fp": 10,
+      "fn": 66,
+      "reference": 3872,
+      "recall": 0.9829545454545454,
+      "precision": 0.9973794549266247,
+      "f1": 0.9901144640998959,
+      "meanErrorMs": 2.3135984118643083
+    },
+    {
+      "method": "amplitude",
+      "sensitivity": 50,
+      "tp": 3834,
+      "fp": 1243,
+      "fn": 38,
+      "reference": 3872,
+      "recall": 0.9901859504132231,
+      "precision": 0.7551703762064211,
+      "f1": 0.856855514582635,
+      "meanErrorMs": 2.3387237002260486
+    },
+    {
+      "method": "robust",
+      "sensitivity": 50,
+      "tp": 3832,
+      "fp": 21,
+      "fn": 40,
+      "reference": 3872,
+      "recall": 0.9896694214876033,
+      "precision": 0.9945497015312743,
+      "f1": 0.9921035598705502,
+      "meanErrorMs": 2.267455346787287
+    }
+  ],
+  "robustSweep": [
+    {
+      "method": "robust",
+      "sensitivity": 20,
+      "tp": 3831,
+      "fp": 25,
+      "fn": 41,
+      "reference": 3872,
+      "recall": 0.9894111570247934,
+      "precision": 0.9935165975103735,
+      "f1": 0.9914596273291926,
+      "meanErrorMs": 2.2549957945416046
+    },
+    {
+      "method": "robust",
+      "sensitivity": 35,
+      "tp": 3832,
+      "fp": 22,
+      "fn": 40,
+      "reference": 3872,
+      "recall": 0.9896694214876033,
+      "precision": 0.99429164504411,
+      "f1": 0.9919751488480456,
+      "meanErrorMs": 2.2551322199025736
+    },
+    {
+      "method": "robust",
+      "sensitivity": 50,
+      "tp": 3832,
+      "fp": 21,
+      "fn": 40,
+      "reference": 3872,
+      "recall": 0.9896694214876033,
+      "precision": 0.9945497015312743,
+      "f1": 0.9921035598705502,
+      "meanErrorMs": 2.267455346787287
+    },
+    {
+      "method": "robust",
+      "sensitivity": 65,
+      "tp": 3832,
+      "fp": 23,
+      "fn": 40,
+      "reference": 3872,
+      "recall": 0.9896694214876033,
+      "precision": 0.9940337224383917,
+      "f1": 0.9918467710625081,
+      "meanErrorMs": 2.2348353050336343
+    },
+    {
+      "method": "robust",
+      "sensitivity": 80,
+      "tp": 3834,
+      "fp": 21,
+      "fn": 38,
+      "reference": 3872,
+      "recall": 0.9901859504132231,
+      "precision": 0.9945525291828794,
+      "f1": 0.9923644363918727,
+      "meanErrorMs": 2.234394018431576
+    }
+  ]
+}

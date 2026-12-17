@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; connect-src 'self' blob:; object-src 'none'; frame-src 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#172232" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="用真实公开心电图学习 P 波、QRS 波群和 T 波，亲手比较心跳检测与参考标注。">
+  <title>PulseLab 心电图实验室</title>
+  <link rel="icon" href="src/pulse.svg">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PulseLab 心电图实验室">
+  <meta property="og:description" content="用公开心电记录学习心拍、噪声和 AI 验证。">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="src/styles.css">
+  <script defer src="data/home.js"></script>
+  <script defer src="src/assets.js"></script>
+  <script defer src="src/engine.js"></script>
+  <script defer src="src/charts.js"></script>
+  <link rel="stylesheet" href="src/studio.css">
+  <link rel="stylesheet" href="src/clinic.css">
+  <link rel="stylesheet" href="src/lab.css">
+  <link rel="stylesheet" href="src/records.css">
+  <link rel="stylesheet" href="src/theme.css">
+  <link rel="stylesheet" href="src/pulse.css">
+  <script defer src="src/desk.js"></script>
+  <script defer src="src/learning.js"></script>
+  <script defer src="src/app.js"></script>
+  <script defer src="src/workshop.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">跳到正文</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#learn"><span class="brand-icon"><img src="src/pulse.svg" width="64" height="64" alt=""></span><span><strong>PulseLab</strong><small>心电图实验室</small></span></a>
+      <nav aria-label="主导航">
+        <a href="#learn" data-route="learn">首页</a>
+        <a href="#heart" data-route="heart">3D 心脏</a>
+        <a href="#lab" data-route="lab">波形工作台</a>
+        <a href="#atlas" data-route="atlas">病例图谱</a>
+        <a href="#ai" data-route="ai">AI 分类</a>
+        <a href="#noise" data-route="noise">噪声实验</a>
+        <a href="#research" data-route="research">研究分析</a>
+        <a href="#report" data-route="report">验证报告</a>
+      </nav>
+      <a class="top-link" href="#import" data-route="import"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-5 5 5-5 5 5M4 14v5a2 2 0 002 2h12a2 2 0 002-2v-5"/></svg>上传心电图</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="container">
+    <p id="route-status" class="sr-only" role="status"></p>
+    <div id="route-loading" class="notice" role="status" hidden>正在打开实验…</div>
+    <div id="route-error" class="notice error-text" hidden role="alert"><span></span> <button id="retry-route" type="button">重试</button></div>
+    <dialog id="worksheet" aria-labelledby="worksheet-title"><h2 id="worksheet-title">心电实验工作纸</h2>
+      <canvas id="worksheet-wave" role="img" aria-label="用于课堂练习的 MIT-BIH 100 心电波形"></canvas>
+      <ol><li>标出 P 波、QRS 波群与 T 波。说明判断依据。</li><li>测量两个相邻 R 峰之间的时间，用 60 除以间隔秒数估算心率。</li><li>分别在低噪与高噪设置下记录 F1，并解释一处漏检或多报。</li></ol>
+      <details id="worksheet-answers"><summary>答案页</summary><p>先找陡峭的 QRS 波群，再在前后观察 P 波和 T 波。RR 与心率可用工作台的两点测量核对。噪声可能盖住候选峰，也可能产生假峰，结果取决于所选窗口和算法。</p></details>
+      <div class="row"><button id="worksheet-print" type="button">打印工作纸</button><form method="dialog"><button type="submit">关闭</button></form></div>
+    </dialog>
+    <div id="fatal" class="notice error-text" hidden role="alert"></div>
+    <noscript><p class="notice">启用 JavaScript 后即可进行互动实验。</p></noscript>
+
+    <section id="view-learn" class="view" aria-labelledby="learn-title">
+      <article class="stage">
+        <canvas id="scan" aria-hidden="true"></canvas>
+        <div class="cover">
+          <div class="live" aria-hidden="true"><i></i> CARDIAC SIGNAL LAB</div>
+          <h1 id="learn-title" tabindex="-1">心电图<span>实验室</span></h1>
+          <p>从一次心跳出发，跟踪心电信号。<br>用真实病例检验 AI 的判断。</p>
+          <div class="launch"><a href="#ai">体验 AI 分类<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a href="#heart"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5M12 12v10"/></svg>探索 3D 心脏</a></div>
+        </div>
+        <div class="telemetry"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6a5 5 0 0 1 9-1 5 5 0 0 1 9 1c2 5-5 11-9 15C8 17 1 11 3 6z"/></svg><strong id="rate">--</strong> bpm<br><small>MIT-BIH 100 · MLII</small></div>
+        <a class="model-link" href="#heart" aria-label="查看心脏模型"></a>
+        <button id="freeze" type="button" aria-pressed="false" disabled>暂停回放</button>
+      </article>
+      <section class="card" id="learning-path">
+        <div class="card-head"><div><h2>学习路径</h2><p id="learning-progress" role="status"></p></div>
+        <div class="row"><button class="action secondary small" type="button" id="learning-reset">重置学习进度</button><button class="action secondary small" type="button" id="worksheet-open">课堂工作纸</button></div></div>
+        <ol id="learning-steps"></ol>
+        <div class="row"><a class="action primary" id="learning-next" href="#parts">开始认波形</a><a href="#import">导入心电图</a><a href="#atlas">病例图谱</a><a href="#research">研究分析</a></div>
+      </section>
+      <section id="parts" class="learn-panel" aria-labelledby="parts-title">
+        <div class="chapter"><h2 id="parts-title">一拍心跳，三个波形</h2><a href="#lab">打开波形工作台　↗</a></div>
+        <div class="lesson">
+          <div class="scope"><div class="signal-head"><span><b></b> 真实心电图 · 记录 100</span><span>MLII　360 Hz</span></div>
+          <canvas id="hero-wave" role="img" aria-label="选择右侧波形查看教学位置"></canvas>
+          <div class="signal-foot"><span>横轴 0.8 秒 · 标注位置为示意</span><span>点击波形切换</span></div></div>
+          <div>
+        <div class="parts-grid" role="group" aria-label="选择心电波形">
+          <button type="button" class="part" data-part="P" aria-pressed="false"><span class="part-badge">P</span><span><strong>心房去极化</strong><small>通常较小，出现在尖波之前</small></span><span class="part-arrow">↗</span></button>
+          <button type="button" class="part" data-part="QRS" aria-pressed="true"><span class="part-badge">QRS</span><span><strong>心室去极化</strong><small>通常最尖、最明显</small></span><span class="part-arrow">↗</span></button>
+          <button type="button" class="part" data-part="T" aria-pressed="false"><span class="part-badge">T</span><span><strong>心室复极化</strong><small>通常更宽，出现在尖波之后</small></span><span class="part-arrow">↗</span></button>
+        </div>
+        <p id="part-detail" class="inline-tip" aria-live="polite"></p></div></div>
+      </section>
+
+      <div class="home-lower">
+        <section class="card practice" aria-labelledby="practice-title">
+          <p class="eyebrow">动手练习</p><h2 id="practice-title">哪一段最像 QRS？</h2>
+          <p>在另一拍真实心电图里，找出最尖锐、最快速的一段。</p>
+          <canvas id="quiz-wave" role="img" aria-label="一拍心电图。三个候选位置 A、B、C 由左到右。请选择最像 QRS 的一段。"></canvas>
+          <div class="choices" role="group" aria-label="练习答案"><button type="button" data-answer="A">A 左侧</button><button type="button" data-answer="B">B 中间</button><button type="button" data-answer="C">C 右侧</button></div>
+          <p id="quiz-feedback" class="feedback" role="status">作答后可以在图上看到所选位置。</p>
+          <details><summary>查看文字解析</summary><p>A 接近 P 波，B 是这拍又窄又陡的 QRS 波群，C 接近 T 波。不同导联看到的 QRS 形态会有变化。</p></details>
+        </section>
+        <section class="card next-card" aria-labelledby="next-title">
+          <p class="eyebrow">继续探索</p><h2 id="next-title">同一次心跳，为什么会数错？</h2>
+          <p>用一段干净信号和添加电极运动噪声的同一段信号做对照。时间和参考心跳都相同，变的是波形有多难辨认。</p>
+          <canvas id="home-noise-wave" role="img" aria-label="同一时间段的两条心电波形，下面一条叠加电极运动噪声。"></canvas>
+          <a class="action secondary" href="#noise">去做噪声对照 <span aria-hidden="true">→</span></a>
+        </section>
+      </div>
+    </section>
+
+        <section class="view" id="view-import" hidden aria-labelledby="intake-title">
+      <div class="chapter"><div><p class="eyebrow">ECG　/　本机离线分析</p><h1 id="intake-title" tabindex="-1">读懂我的心电图</h1></div>
+        <div class="row"><button id="erase" type="button" class="action secondary">清除数据</button><button id="cancelIntake" class="action secondary" type="button" hidden>取消读取</button><button class="action primary" id="savePDF" type="button" disabled>导出分析 PDF ↓</button></div></div>
+      <div class="importGrid">
+        <div id="dropArea" class="card">
+          <svg width="52" height="52" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h16l9 9v30H11V4h3M30 4v10h9M4 28h12l4-8 6 16 5-10 2 2h12"/></svg>
+          <h2>拖入仪器报告或原始波形</h2>
+          <p>CSV · PDF · JPG · PNG · WebP　/　最大 25 MB</p>
+          <div class="row"><button class="action primary" id="pickECG" type="button">选择本地文件　↑</button><input hidden type="file" id="uploadECG" accept=".csv,.tsv,.txt,.pdf,.png,.jpg,.jpeg,.webp"><button class="action secondary" id="manualRead">手动录入读数</button></div>
+          <small>请先遮盖姓名、证件号与条码。文件仅在本页处理。</small>
+        </div>
+        <div class="card guide"><h2>先选对文件</h2>
+          <p><b>数字波形 CSV</b>　自动计算各导联心率、间期与波动，支持 1–12 导联。</p>
+          <p><b>报告 PDF 或照片</b>　自动识别连续深色曲线或文字版 PDF 的仪器读数。请正向拍摄，避免反光和遮挡。</p>
+          <div class="row"><select id="samplePick" aria-label="选择公开示例"><option value="100">100 · 规则心拍</option><option value="119">119 · 提前搏动</option><option value="208">208 · 多种形态</option></select><button id="runDemo" class="action primary">体验示例 →</button></div>
+          <details><summary>CSV 要求与模板</summary>首列 time_s 或 time_ms，随后各导联默认 mV，微伏请使用 _uV 后缀。支持 100–1000 Hz 等间隔采样，2–120 秒，±20 mV。<button class="action secondary" id="sampleCSV">下载样例</button></details>
+        </div>
+      </div>
+      <div id="inStatus" role="status"></div>
+      <button id="retry" class="action primary" hidden>重新上传</button>
+      <section class="card" id="outcome" hidden>
+        <div class="chapter"><h2>结果摘要</h2><button class="action primary" id="savePDFInline" type="button" disabled>导出分析 PDF ↓</button></div>
+        <div id="analysisRows"></div>
+        <div class="conclusion"><h3>结果摘要</h3><p id="finalNote"></p></div>
+        <div id="autoTiming" hidden><label>蓝框覆盖时长（秒） <input type="number" min="2" max="30" step=".01" id="timeValue"></label> <button id="timeApply" class="action secondary">按实际时长估算心率</button><p id="timeHelp"></p></div>
+        <small>报告含原始影像或数字波形。多页 PDF 按当前页分析并导出。</small>
+      </section>
+      <section class="card" id="picture" hidden>
+        <div class="chapter"><h2>原始影像</h2><select id="pdfPages" aria-label="页码" hidden></select></div>
+        <p>专业复核（可选） · 如需另行分析，拖动框选单行深色曲线，避开文字、标尺和其他导联。</p>
+        <div class="row"><button id="redact-image" class="action secondary small" type="button" aria-pressed="false">遮盖个人信息</button><button id="undo-redaction" class="action secondary small" type="button" disabled>撤销遮盖</button></div>
+      <p id="redact-note" role="status"></p><canvas id="paper" aria-label="原始心电图影像，可框选波形或遮盖个人信息"></canvas>
+        <div class="row"><label>框内实际时长（秒） <input id="seconds" type="number" min="2" max="30" step=".01" placeholder="按原图标尺核实"></label><button id="extractTrace" class="action secondary">预览提取效果</button></div>
+        <p>25 mm/s 时每大格 0.2 秒，50 mm/s 时每大格 0.1 秒。时长未知请勿估算。</p><p id="traceNote" role="status"></p>
+        <div id="verifyTrace" hidden><canvas id="previewTrace"></canvas><button id="acceptTrace" class="action primary">已核对蓝线与时长，估算节律</button></div>
+      </section>
+      <section class="card" hidden id="measureReport">
+        <h2>仪器测量值解读</h2><p>自动读取后，可在这里补充或修正读数。核对单位，未提供的项目留空。</p>
+        <div id="values"></div>
+        <div class="row"><label><input type="checkbox" id="confirmValues"> 已对照原报告核实</label><button id="readValues" class="action primary">生成逐项解读</button></div>
+        <div id="readingResult" role="status"></div>
+      </section>
+      <section id="waveReport" hidden>
+        <div class="card summaryCard"><div class="chapter"><div><h2>心拍与节律分析</h2><p id="sourceLabel"></p></div><div class="row"><select id="leadPick" aria-label="导联"></select><button id="saveRR" class="action secondary">导出间期 CSV ↓</button></div></div>
+        <div id="summaryStats"></div><p id="summaryText"></p><div id="leadRows" class="row"></div></div>
+        <div class="card"><div class="chapter"><h2>波形与候选心拍</h2><select id="spanWave" aria-label="波形窗口"><option value="3">3 秒</option><option selected value="6">6 秒</option><option value="12">12 秒</option><option value="120">全程</option></select></div>
+        <div class="row adjust"><label><input type="checkbox" id="editPeak"> 手工校正心拍</label><button class="action secondary" id="undoPeak">撤销</button><button class="action secondary" id="resetPeak">恢复自动检测</button><small id="editTip">勾选后点击波形补标，点击已有标记附近删除。</small></div>
+        <canvas id="importWave"></canvas><input type="range" min="0" max="1" value="0" id="scrollWave" aria-label="移动波形">
+        <h3>RR 间期趋势 · 点击查看对应波形</h3><canvas id="trend"></canvas>
+        <p id="eventsTitle"></p><div id="eventsList" class="row"></div></div>
+        <details class="card"><summary>如何读图？结果有什么限制？</summary>
+        橙色虚线对应自适应斜率法在当前导联找到的候选心拍。相邻候选心拍之间的时间为 RR 间期。趋势图橙点标出间期偏差，蓝色底纹表示上方窗口。未剔除异常搏动和伪差，短片段的 RMSSD 与 RR 标准差仅作描述，无法评估自主神经功能。图片曲线通过深色像素近似重建，采样率为重采样值，不能据此测量临床电压、ST 段或诊断心律失常。</details>
+      </section>
+      <p class="disclaimer">教学与研究用途 · 结果未经临床验证。成人静息参考范围不适用于儿童等所有人群，请由医生结合症状与原始心电图复核。如有持续胸痛、晕厥或呼吸困难，请立即寻求急救。</p>
+    </section>
+
+    <section id="view-ai" class="view" hidden aria-labelledby="aiTitle">
+      <div class="page-head"><div><p class="eyebrow">机器学习　/　N 与 V 分类</p><h1 id="aiTitle" tabindex="-1">这一拍是室性早搏吗？</h1>
+      <p>室性早搏（V）起源于心室，常来得早、波形较宽。让模型从标注中学习，再与正常搏动（N）区分。</p></div>
+      <button class="action secondary" id="aiSave">导出逐拍结果 ↓</button></div>
+      <div class="study-switch" role="group" aria-label="分类实验">
+        <a href="#ai">单拍解释</a><a href="#ai?study=folds">跨记录验证 · 28 条</a>
+      </div>
+      <p class="notice">教学模型 · 仅供教学与研究。V 分数衡量模型在这批标注数据上的分类倾向。</p>
+      <details class="card" id="ai-method"><summary>标签映射、模型卡与适用范围</summary>
+        <table><caption>本实验保留的 MIT-BIH 原始标签</caption><thead><tr><th scope="col">原始符号</th><th scope="col">本实验标签</th></tr></thead><tbody><tr><td>N</td><td>N · 常规搏动</td></tr><tr><td>V</td><td>V · 室性期前搏动</td></tr><tr><td>其他原始符号</td><td>排除。AAMI 分组可把其他符号归入 N、S 等类别，其结果需要单独比较。</td></tr></tbody></table>
+        <p>模型以参考标注位置切取 MLII 波形，训练标准化参数和分类器时只使用训练折。同一受试者的 201 与 202 保留在同一折。上传资料仅在本机分析。</p>
+        <details><summary>基础逻辑回归 · LR-3</summary><p>三项输入为前后 RR 比例、QRS 等效宽度和峰峰值。跨记录成绩及 95% 区间见下方统计表。</p></details>
+        <details><summary>扩展逻辑回归 · LR-7</summary><p>加上局部 RR、宽度比和波形相似度。部分特征读取后续标注，仅适用于离线教学。</p></details>
+        <details><summary>梯度提升树 · GBDT-7</summary><p>用同样七项特征训练非线性模型，学习分箱和树时仅使用训练折。阈值扫描用于探索。</p></details>
+        <p>PulseLab 3.0.0 · 代码 MIT · MIT-BIH 1.0.0 数据 ODC-BY-1.0。本页分数只描述闭集 N/V 任务。异位搏动、起搏或未见导联可能落在训练范围之外，需复核；仅供教学与研究。</p>
+        <p><a href="docs/跨记录验证.md">完整模型设置与引用</a></p>
+      </details>
+      <div id="foldStudy" hidden>
+        <section class="card controls">
+          <label>测试范围<select id="foldRecord"><option value="">全部记录 · 五折合并</option></select></label>
+          <label>V 分数 ≥ 阈值　<output for="foldCut" id="foldLabel"></output><input type="range" id="foldCut" min="1" max="99" value="50"></label>
+          <button class="action secondary" id="resetFolds">恢复默认</button>
+        </section>
+        <div id="modelCards"></div>
+        <div class="fold-layout">
+          <section class="card">
+            <div class="chapter"><h2>阈值如何影响 F1？</h2><small>点击曲线调整阈值</small></div>
+            <canvas id="foldPlot" role="img" aria-label="三种分类模型的阈值与 V 类 F1 曲线"></canvas>
+            <p id="foldCaption" aria-live="polite"></p>
+          <p>探索性阈值扫描。若用这些测试折挑选阈值，应另用独立数据验证。把 0.8 的 V 分数当作个人患病率 80% 会误读模型输出。</p>
+          <div id="fold-aggregate" class="table-wrap"></div>
+          <p id="fold-causal"></p>
+          <details><summary>查看各记录与各折的 N、V 支持数</summary><div id="fold-support" class="table-wrap"></div></details>
+          <details id="fold-score-detail"><summary>查看精确率–召回率与校准</summary>
+            <p id="fold-score-summary"></p>
+            <div class="clinic-grid"><canvas id="pr-plot" role="img" aria-label="精确率–召回率曲线"></canvas><canvas id="calibration-plot" role="img" aria-label="平均分数对实际 V 比例的校准曲线"></canvas></div>
+            <div id="calibration-table" class="table-wrap"></div>
+          </details>
+          </section>
+          <section class="card">
+            <div class="chapter"><h2>错误集中在哪些记录？</h2>
+            <select id="errorModel" aria-label="错误分布模型"><option>基础逻辑回归</option><option selected>扩展逻辑回归</option><option>梯度提升树</option></select></div>
+            <p class="error-key"><i></i>误报 <i></i>漏报　·　点击记录查看三种模型</p>
+            <div id="errorBars"></div>
+            <p class="description">按错误拍数列出前 5 条。每条记录包含的 N 和 V 数量不同。</p>
+          </section>
+        </div>
+        <details class="card"><summary>五折验证如何避免同一人的心拍出现在训练和测试中？</summary>
+          <p>将 28 条完整记录分成五组，同一受试者的 201 和 202 放在同组。每次只用四组拟合模型和标准化参数，预测剩余一组。这里使用离线预先计算的测试分数，合并各折的心拍计算指标。</p>
+          <p>基础逻辑回归使用前间期占比、等效宽度和峰峰值。扩展逻辑回归与梯度提升树还使用前后间期与局部中位数之比、相对宽度、与邻拍的波形相似度。三者都依赖人工标注位置和后续心拍，只评估 N 和 V。</p>
+          <p>若分母为零，对应指标显示为横线。无 V 且未报 V 时，F1 曲线留空。调整阈值用于探索，不能将选出的最高分当作独立测试结果。仅供教学，分数不代表患病概率。</p>
+        </details>
+      </div>
+      <div id="beatStudy">
+      <div class="controls card">
+        <label>学习特征<select id="feature"><option>节律 + 波形</option><option>只看节律</option><option>只看波形</option></select></label>
+        <label>测试记录<select id="cohort"><option value="">119 + 208</option><option>119</option><option>208</option></select></label>
+        <label>V 分数 ≥ 阈值　<output for="cut" id="cutLabel"></output><input type="range" id="cut" min="1" max="99" value="50"></label>
+        <button id="defaultAI" class="action secondary">恢复默认</button>
+      </div>
+      <div class="bench">
+        <section class="card"><h2>分类结果</h2><p id="sampleCount"></p>
+          <div id="scores"></div><div id="matrix"></div>
+          <p id="comparison"></p>
+        </section>
+        <section class="card"><div class="chapter"><h2>逐拍复核</h2><div><button id="backBeat" class="action secondary">上一拍</button> <button id="nextBeat" class="action secondary">下一拍</button></div></div>
+          <p id="beatInfo"></p><p id="ood-note" class="description"></p><canvas id="caseWave" aria-label="以参考标注为中心的 600 毫秒心电波形"></canvas>
+          <div id="explain" aria-live="polite"></div>
+        </section>
+      </div>
+      <details class="card"><summary>模型如何学习？如何读懂指标？</summary>
+      <p>召回率回答“真正的 V 找到了多少”，精确率回答“报出的 V 有多少是对的”。F1 是两者的调和平均值。分数达到阈值就判为 V，分数不代表患病概率。</p>
+      <p>在 MIT-BIH 记录 106、116、200、223 上计算均值和标准差并训练逻辑回归。只保留有前后邻拍且窗口完整的 N 和 V。节律取前 RR 间期占前后间期之和的比例。波形取标注前后各 100 ms 内的峰峰值和等效宽度（相对两端均值的绝对面积除以峰峰值），后者并非临床 QRS 时限。</p>
+      <p>逐拍复核中的各项贡献等于标准化特征乘以权重。正值推向 V，负值推向 N。各项加截距后经 sigmoid 得到分数。模型依赖参考心拍位置和下一拍，适合离线教学。噪声、个体形态和其他心律都可能影响结果。仅两条记录用于测试，交互调参后结果仅供探索，不能用于诊断。</p></details>
+      </div>
+    </section>
+    <section id="view-heart" class="view" aria-labelledby="heart-title" hidden>
+      <div class="page-head"><div><p class="eyebrow">电传导　/　瓣膜与血流　/　泵血计算</p><h1 id="heart-title" tabindex="-1">心脏与电传导</h1><p>拖动心脏调整视角，慢放一拍，并与真实心电图对照。模型的解剖比例和传导时间为教学示意，仅供教学与研究。</p></div><a class="action secondary" href="#lab">到工作台看更多波形 <span aria-hidden="true">→</span></a></div>
+      <div class="heart-layout">
+        <section class="heart-stage" aria-label="可旋转的心脏模型">
+          <div class="heart-toolbar"><div class="model-modes" role="group" aria-label="模型显示方式"><button type="button" data-heart-mode="flow" aria-pressed="true">电传导</button><button type="button" data-heart-mode="anatomy" aria-pressed="false">外形结构</button><button type="button" data-heart-mode="section" aria-pressed="false">四腔剖面</button><button type="button" data-heart-mode="blood" aria-pressed="false">血流循环</button></div><div class="heart-camera" role="group" aria-label="调整视角"><button type="button" id="heart-zoom-out" aria-label="缩小">−</button><button type="button" id="heart-zoom-in" aria-label="放大">＋</button><button type="button" id="heart-tour" aria-pressed="false">自动巡游</button><button class="heart-reset" type="button" id="heart-reset">重置视角</button></div></div>
+          <div class="heart-layerbar" role="group" aria-label="显示心脏结构图层"><button type="button" data-heart-layer="vessels" aria-pressed="true"><i></i>冠状血管</button><button type="button" data-heart-layer="conduction" aria-pressed="true"><i></i>传导路径</button><button type="button" data-heart-layer="labels" aria-pressed="true"><i></i>结构标注</button></div>
+          <canvas id="heart-model" tabindex="0" role="img" aria-label="教学用 3D 心脏。拖动或按方向键可以旋转，加号和减号可以缩放。"></canvas>
+          <select aria-label="心脏观察角度" id="heart-viewpoint"><option>正面观</option><option>背面观</option><option>侧面观</option><option>上方观</option></select><div class="heart-corner" aria-hidden="true"><span></span>拖动旋转 · 滚轮或 ＋／－ 缩放</div>
+        </section>
+        <aside class="card heart-story" aria-label="心脏结构和电传导说明">
+          <p class="eyebrow">信号现在到哪儿了？</p>
+          <h2 id="heart-phase-title">P 波</h2>
+          <p id="heart-phase-text"></p>
+          <div class="heart-steps" role="group" aria-label="选择电传导阶段">
+            <button type="button" data-phase="0" aria-pressed="true"><b>P</b><span>心房先开始</span></button>
+            <button type="button" data-phase="1" aria-pressed="false"><b>PR</b><span>暂经房室结</span></button>
+            <button type="button" data-phase="2" aria-pressed="false"><b>QRS</b><span>传遍心室</span></button>
+            <button type="button" data-phase="3" aria-pressed="false"><b>T</b><span>心室电活动恢复</span></button>
+          </div>
+          <p class="description">3D 结构、传导路径和阶段范围为教学示意。波形来自 PhysioNet 记录 100。</p>
+          <div id="heart-anatomy" hidden><h2>沿外表找结构</h2><label class="stacked">定位结构<select id="heart-landmark"></select></label><p class="inline-tip" id="heart-landmark-text"></p></div>
+          <div id="heart-section" hidden><h2>心脏里面有四个腔</h2><label class="stacked">观察心腔<select id="heart-chamber"></select></label><p class="inline-tip" id="heart-chamber-text"></p><div class="mechanics">
+            <strong id="valve-reading"></strong>
+            <svg viewBox="-6 0 332 85" role="img" aria-label="左心室容积随时间变化，圆点指示当前容积">
+              <path stroke="#d4e0f2" fill="none" d="M0 10H320M0 45H320M0 80H320"/>
+              <polyline id="volume-line" fill="none" stroke="#265eda" stroke-width="2.8"/>
+              <circle id="volume-dot" r="5.5" fill="#ed7344" stroke="white" stroke-width="1.5"/>
+            </svg>
+            <div class="cycle-buttons"><button data-cycle="175">充盈</button><button data-cycle="330">等容收缩</button><button data-cycle="455">射血</button><button data-cycle="590">等容舒张</button></div>
+            <p id="valve-state"></p>
+          </div>
+          <p class="description">瓣膜开合和容积曲线按下方泵血参数模拟。时间轴为 800 ms 教学示意，容积并非从心电图测得。</p></div>
+          <div id="heart-circulation" hidden><h2>血液在心脏里走哪条路？</h2><div class="circulation-key"><span><i class="venous"></i>静脉血 · 氧较少</span><span><i class="arterial"></i>动脉血 · 氧较多</span></div><label class="stacked">跟踪一条路径<select id="heart-route"></select></label><p class="inline-tip" id="heart-route-text"></p><p class="description">发光粒子表示血液前进方向。为便于观察，四段循环分开呈现；真实血流连续并受瓣膜启闭与压力差驱动。</p></div>
+        </aside>
+      </div>
+      <section class="card heart-strip"><div class="card-head"><div><h2>同一拍真实心电图</h2><p>点击波形或拖动进度，模型和波形指针同步移动。</p></div><button id="heart-play" class="action primary small" type="button" aria-pressed="false">▶ 慢放一拍</button></div><canvas id="heart-ecg" role="img" aria-label="真实心电图，指针随传导教学阶段改变。"></canvas><div class="timeline"><output for="heart-progress" id="heart-time">150 ms</output><input id="heart-progress" type="range" min="0" max="800" value="150" aria-label="心跳教学进度"><span>800 ms</span></div></section>
+      <section class="card pump-card" aria-labelledby="pump-title">
+        <div class="pump-head">
+          <div><p class="eyebrow">生物医学计算　/　心脏泵血</p><h2 id="pump-title">一颗心脏，一分钟能输送多少血？</h2>
+          <p>调节三个参数，观察“每次泵出多少”怎样变成“每分钟输送多少”。模型的心室收缩幅度也会随射血分数改变。</p></div>
+          <div class="pump-formulas" aria-label="计算公式"><code>SV = EDV − ESV</code><code>EF = SV ÷ EDV × 100%</code><code>CO = SV × HR ÷ 1000</code></div>
+        </div>
+        <div class="pump-grid">
+          <div class="pump-controls">
+            <label><span>心率 <abbr title="Heart Rate">HR</abbr> <b><output for="pump-heart-rate" id="pump-hr-output">72</output> 次/分</b></span><input id="pump-heart-rate" type="range" min="40" max="180" step="1" value="72"></label>
+            <label><span>舒张末期容积 <abbr title="左室舒张末容积">EDV</abbr> <b><output for="pump-edv" id="pump-edv-output">120</output> mL</b></span><input id="pump-edv" type="range" min="80" max="220" step="5" value="120"><small>心室充满、准备射血时的血量</small></label>
+            <label><span>收缩末期容积 <abbr title="左室收缩末容积">ESV</abbr> <b><output for="pump-esv" id="pump-esv-output">50</output> mL</b></span><input id="pump-esv" type="range" min="20" max="115" step="5" value="50"><small>心室收缩结束后剩余的血量。上限随 EDV 调整。</small></label>
+          </div>
+          <div class="pump-visual" aria-hidden="true">
+            <div class="volume-vessel"><div class="volume-fill" id="pump-volume-fill"><div class="volume-ejected" id="pump-volume-ejected"><span>射出的 SV</span></div><div class="volume-remaining" id="pump-volume-remaining"><span>余下的 ESV</span></div></div></div>
+            <div class="volume-scale"><span>220 mL</span><span>0 mL</span></div>
+          </div>
+          <div class="pump-results" aria-live="polite">
+            <div class="pump-result primary"><span>每搏输出量 SV</span><strong><b id="pump-sv">70</b><small>mL / 次</small></strong><small>成人静息约 60–100 mL，随体型和状态而异。</small></div>
+            <div class="pump-result"><span>射血分数 EF</span><strong><b id="pump-ef">58%</b></strong><small id="pump-ef-note"></small></div>
+            <div class="pump-result"><span>心输出量 CO</span><strong><b id="pump-co">5.0</b><small>L / min</small></strong><small id="pump-co-note"></small></div>
+            <div class="pump-result compact"><span>一次心动周期</span><strong><b id="pump-cycle">833 ms</b></strong><small>60,000 ÷ 心率</small></div>
+          </div>
+        </div>
+        <div class="pump-footer"><p id="pump-reading"></p><button class="action secondary small" id="pump-reset" type="button">恢复静息示例</button></div>
+        <p class="description">静息成人射血分数常以约 50%–70% 作教学参考，心输出量常约 4–8 L/min；运动、体型、年龄和测量方法都会改变数值。本卡使用简化公式，数值不构成心功能诊断。</p>
+        <details class="card" id="pv-panel"><summary>左室压力–容积环</summary><p>左右边界随 ESV 和 EDV 联动。压力曲线和瓣膜事件为教学示意。</p><canvas id="pv-loop" role="img" aria-label="教学压力容积环"></canvas><p>沿环观察充盈、等容收缩、射血与等容舒张。环的宽度是每搏输出量。</p></details>
+    </section>
+
+    </section>
+
+    <section id="view-lab" class="view" aria-labelledby="lab-title" hidden>
+      <div class="page-head"><div><p class="eyebrow">信号与参考标注</p><h1 id="lab-title" tabindex="-1">波形工作台</h1><p>挑一段心电图，逐秒看电脑和参考标注数出的心跳。</p></div><div class="head-actions"><button id="wave-download" class="action secondary" type="button">下载当前波形 CSV <span aria-hidden="true">↓</span></button><label class="action secondary import-btn">导入 CSV <span aria-hidden="true">↑</span><input id="import-file" type="file" accept=".csv,text/csv" aria-label="导入波形 CSV"></label></div></div>
+      <p id="import-status" class="feedback" role="status" hidden></p>
+      <div class="record-grid" id="record-grid" aria-label="可选心电记录"></div>
+      <div class="lab-grid">
+        <article class="card waveform-card">
+          <div class="card-head"><div><h2 id="wave-title"></h2><p id="wave-info"></p></div><button id="play" class="action primary small" type="button" aria-pressed="false">▶ 播放</button></div>
+          <div class="mini-controls">
+            <label>导联<select id="lead"></select></label>
+            <label>视窗<select id="window"><option value="3">3 秒</option><option value="6" selected>6 秒</option><option value="12">12 秒</option><option value="36">全片段</option></select></label>
+            <label>信号层<select id="layer"><option value="raw">原始信号</option><option value="filtered">去除基线漂移</option><option value="energy">斜率能量</option></select></label>
+            <div class="wave-tools"><button type="button" id="back" aria-label="向前查看" title="向前查看">←</button><button type="button" id="forward" aria-label="向后查看" title="向后查看">→</button><button id="reset" type="button" aria-label="回到片段开始" title="回到片段开始">↺</button></div>
+          </div>
+          <div id="wave-control" role="group" tabindex="0" aria-label="交互式心电波形" aria-describedby="wave-keys"><canvas id="main-wave" class="main-wave" aria-hidden="true"></canvas></div>
+          <details id="wave-keys"><summary>波形设置与键盘操作</summary>
+            <p>波形获得焦点后，左右方向键移动时间，空格选窗口中央，M 测量，A 添加标记。也可输入精确秒数。</p>
+            <div class="row">
+              <label><input id="paper-grid" type="checkbox"> ECG 纸网格</label>
+              <label>纸速 <select id="paper-speed"><option value="25">25 mm/s</option><option value="50">50 mm/s</option></select></label>
+              <label>增益 <select id="paper-gain"><option value="10">10 mm/mV</option><option value="5">5 mm/mV</option><option value="20">20 mm/mV</option></select></label>
+              <label><input id="match-links" type="checkbox"> 显示配对连线</label>
+              <label>播放速度 <select id="play-speed"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+              <label><input id="play-loop" type="checkbox"> 循环</label>
+            </div>
+            <div class="row"><label>选取时间（秒） <input id="wave-time-input" type="number" inputmode="decimal" min="0" step="any" aria-describedby="wave-input-error"></label>
+              <button id="select-time" class="action secondary small" type="button">选取时间</button><button id="wave-png" class="action secondary small" type="button">下载波形 PNG</button></div>
+            <p id="wave-input-error" role="status"></p>
+          </details>
+          <div class="timeline"><output for="timeline" id="window-time"></output><input id="timeline" type="range" min="0" max="0" value="0" aria-label="移动波形窗口"><span id="clip-duration"></span></div>
+          <div class="legend waveform-legend">
+            <label><input id="show-ref" type="checkbox" checked><i class="key expert"></i>参考心跳</label>
+            <label><input id="show-auto" type="checkbox" checked><i class="key machine"></i>算法找到的事件</label>
+            <span><i class="key manual"></i>我的标记</span>
+          </div>
+          <div class="cursor-row"><span id="cursor-label" aria-live="polite"></span><button id="mark" class="action secondary small" type="button" disabled>添加标记</button><button id="undo" class="action secondary small" type="button" disabled>撤销上一个</button></div>
+          <div class="measurement-controls"><button id="measure" class="action secondary small" aria-pressed="false" type="button">两点测量</button><button id="measure-clear" class="action secondary small" type="button" disabled>清除</button><output for="measure measure-clear" id="measure-readout" aria-live="polite"></output></div>
+        </article>
+        <aside class="card lab-sidebar">
+          <p class="eyebrow">调试心跳检测</p><h2>电脑怎么数？</h2>
+          <label class="stacked">检测方法<select id="method"><option value="adaptive">自适应斜率法</option><option value="amplitude">固定振幅法</option><option value="robust">稳健融合法 · 新</option></select></label>
+          <p id="method-description" class="description"></p>
+          <label class="stacked"><span class="slider-label">检出倾向 <output for="sensitivity" id="sensitivity-value">50</output></span><input id="sensitivity" type="range" min="0" max="100" value="50" aria-describedby="detection-tendency"></label><small id="detection-tendency">调高时更容易报出心拍，通常提高召回率，也可能因多报而降低精确率。</small>
+          <div class="range-labels"><span>少报一些</span><span>多找一些</span></div>
+          <button id="preset" class="action secondary small" type="button">恢复验证用参数</button>
+          <div id="lab-counts" class="counter-grid"></div>
+          <p id="lab-plain" class="inline-tip"></p>
+          <section class="lab-quality" aria-labelledby="quality-title">
+            <div class="insight-head"><div><span>当前导联信号质量</span><b id="quality-grade">正在评估</b></div><strong id="quality-score">--</strong></div>
+            <div class="quality-meter" aria-hidden="true"><i id="quality-meter"></i></div>
+            <div class="quality-parts"><span>接触 <b id="quality-contact">--</b></span><span>基线 <b id="quality-baseline">--</b></span><span>清晰度 <b id="quality-clarity">--</b></span></div>
+            <p id="quality-note"></p><button id="quality-pick" class="action secondary small" type="button">自动选择更清晰导联</button>
+          </section>
+          <section class="lab-compare" aria-labelledby="compare-title">
+            <div class="insight-head"><div><span id="compare-title">同检出倾向算法对照</span><b>当前片段</b></div></div>
+            <div id="compare-rows"></div><p class="description">三种方法使用同一检出倾向和同一段参考标注，便于直观看清增益与代价。</p>
+          </section>
+        </aside>
+      </div>
+      <div class="lab-grid lower-grid">
+        <section class="card" id="matching-experiment">
+        <h2>匹配容差与不应期</h2>
+        <div class="clinic-grid">
+          <label>匹配容差 <output id="tolerance-value" for="tolerance">150 ms</output><input type="range" id="tolerance" min="20" max="250" step="5" value="150"></label>
+          <label>检测不应期 <output id="refractory-value" for="refractory">240 ms</output><input type="range" id="refractory" min="120" max="420" step="5" value="240"></label>
+        </div>
+        <p>按时间顺序做一对一贪心匹配。遇到容差内的检测时，优先配对；算法不回头寻找全局最小定位误差。片段首尾截断与滤波边界可能影响结果。</p>
+        <h3>成功匹配拍的绝对定位误差</h3><ul id="error-histogram" class="metric-bars"></ul>
+      </section>
+      <details class="card" id="detector-process">
+        <summary>观察 Pan–Tompkins 思路的处理步骤</summary>
+        <p>这组独立示意用平滑和去基线近似带通，再做差分、平方和 150 ms 窗积分。工作台的检测结果仍使用所选算法及其参数。</p>
+        <label>处理阶段 <select id="process-stage">
+          <option value="filtered">近似带通</option><option value="derivative">微分</option><option value="squared">平方</option>
+          <option value="integrated">移动窗积分</option><option value="threshold">门槛对照</option>
+        </select></label>
+        <canvas id="process-wave" role="img" aria-label="心拍检测步骤的中间信号"></canvas>
+        <p id="process-note"></p>
+      </details>
+      <article class="card rr-card"><div class="card-head"><div><h2>两拍之间有多长？</h2><p>相邻心跳间隔换算出的瞬时心率，单位为次／分。</p></div><span id="rr-median" class="tag"></span></div><canvas id="rr-chart" class="rr-chart" role="img" aria-label="片段内相邻心跳间隔换算的瞬时心率曲线。"></canvas><p id="rr-caption" class="description"></p></article>
+        <article class="card events-card">
+          <div class="card-head"><div><h2>逐拍对照</h2><p>点时间定位，导出整个片段的对照与个人标记。</p></div><button id="event-export" class="action secondary small" type="button">导出 <span aria-hidden="true">↓</span></button></div>
+          <div class="event-bar"><label>查看<select id="event-filter"><option value="all">所有事件</option><option value="miss">漏掉的</option><option value="extra">多出的</option><option value="match">对上的</option><option value="manual">我的标记</option></select></label><span id="event-count"></span></div>
+          <div class="table-wrap"><table><caption>参考标注、检测结果与个人标记</caption><thead><tr><th scope="col">片段时间</th><th scope="col">结果</th><th scope="col">参考类型</th><th scope="col">时间偏差</th></tr></thead><tbody id="event-rows"></tbody></table></div><div id="event-pages" class="row" hidden><button id="event-prev" type="button">上一页</button><output id="event-page" for="event-prev event-next" aria-live="polite"></output><button id="event-next" type="button">下一页</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="view-atlas" class="view" aria-labelledby="atlas-title" hidden>
+      <div class="page-head"><div><p class="eyebrow">PhysioNet　/　公开心电记录</p><h1 id="atlas-title" tabindex="-1">病例图谱</h1><p>选择数据集，按编号或标注查找记录。切换导联，观察同一次心跳的不同形态。</p></div><a class="action secondary" href="results/atlas-validation.csv" download>下载 MIT-BIH 检测结果 <span aria-hidden="true">↓</span></a></div>
+      <details class="card"><summary>MIT-BIH 心拍标注符号</summary><p>N 常规搏动 · L 左束支阻滞 · R 右束支阻滞 · A 房性早搏 · a 房早伴差异传导 · J 交界性早搏 · S 室上性早搏 · V 室性早搏 · F 融合搏动 · Q 无法分类 · / 起搏心拍</p></details>
+      <div id="atlas-counts" class="atlas-stat-grid" aria-label="数据覆盖范围"></div>
+      <section class="card atlas-controls" aria-label="筛选扩展记录">
+        <label>数据集<select id="atlas-source"><option value="ptb">PTB-XL · 十二导联</option><option value="mit">MIT-BIH · 双导联</option></select></label>
+        <label>记录编号<input id="atlas-search" type="search" placeholder="例如 200"></label>
+        <label>数据集标注<select id="atlas-symbol"><option value="">全部标注</option></select></label>
+        <label>排序方式<select id="atlas-sort"><option value="id">记录编号</option><option value="count">参考心拍最多</option><option value="errors">自适应方法错误最多</option></select></label>
+      </section>
+      <div class="atlas-body">
+        <section class="atlas-list"><div class="pager"><button id="atlas-prev" aria-label="上一页">‹</button><span id="atlas-results" role="status"></span><button id="atlas-next" aria-label="下一页">›</button></div><div id="atlas-records"></div></section>
+        <section class="card atlas-detail" id="atlas-detail" aria-label="所选记录详情"></section>
+      </div>
+      <p class="description">Wagner 等 · PTB-XL v1.0.3（CC BY 4.0）与 Moody、Mark · MIT-BIH（ODC-BY 1.0）。图谱按记录计数，片段不另计。<a href="https://physionet.org/content/ptb-xl/1.0.3/" target="_blank" rel="noopener">查看 PTB-XL 来源 ↗</a></p>
+    </section>
+
+    <section id="view-noise" class="view" aria-labelledby="noise-title" hidden>
+      <div class="page-head"><div><p class="eyebrow">同一段心跳的对照实验</p><h1 id="noise-title" tabindex="-1">噪声会让电脑数错多少拍？</h1><p>上面保留原始信号，下面加入不同强度的电极运动噪声。比较同一个时间窗口。</p></div><a class="action secondary" href="#report">查看整段验证 <span aria-hidden="true">→</span></a></div>
+      <section class="card noise-card">
+        <div class="card-head noise-head"><div><h2>把两条波形对齐</h2><p id="noise-settings-note"></p></div><div class="noise-settings"><label>算法<select id="noise-method"><option value="adaptive">自适应斜率法</option><option value="amplitude">固定振幅法</option></select></label><label>检出倾向<select id="noise-sensitivity"><option value="preset">开发集选定</option></select></label></div></div>
+        <div id="noise-choices" class="noise-choices" role="group" aria-label="选择噪声强度"><button type="button" data-noise="118e24">轻 · 24 dB</button><button type="button" data-noise="118e12">中 · 12 dB</button><button type="button" data-noise="118e06">重 · 6 dB</button><button type="button" data-noise="118e00">很重 · 0 dB</button></div>
+        <div class="strip-head"><strong><i class="key expert"></i>原始记录 118</strong><span>共同纵轴 · mV</span></div>
+        <canvas id="noise-clean" class="noise-wave" role="img" aria-label="原始心电信号与参考标注。"></canvas>
+        <div class="strip-head"><strong><i class="key machine"></i><span id="noise-case-title"></span></strong><span>橙色虚线表示算法检出的事件</span></div>
+        <canvas id="noise-shift" class="noise-wave" role="img" aria-label="加入电极运动噪声后的心电信号与检测结果。"></canvas>
+        <div class="timeline"><output for="noise-position" id="noise-time"></output><input id="noise-position" type="range" min="0" max="0" value="0" aria-label="同步移动两条波形"><span id="noise-duration"></span></div>
+        <div class="noise-event-line"><label>预测加噪窗口的 F1 <output id="noise-guess-label" for="noise-guess">80%</output><input id="noise-guess" type="range" min="0" max="100" value="80"></label><button id="noise-compare-guess" class="action secondary small" type="button">核对预测</button><p id="noise-guess-note" role="status"></p></div>
+        <div class="noise-event-line"><button id="noise-next-error" class="action secondary small" type="button">定位下一处检测误差 <span aria-hidden="true">→</span></button><p id="noise-event-message" role="status"></p></div>
+      </section>
+      <details class="card" id="noise-simulation"><summary>合成噪声与滤波对照</summary>
+        <p>用固定种子生成合成干扰。信噪比是信号与加入噪声的功率比。合成结果和实录压力测试分别计算。</p>
+        <div class="row" id="noise-mixer">
+          <label><input type="checkbox" value="baseline" checked> 基线漂移</label>
+          <label><input type="checkbox" value="muscle"> 肌电样干扰</label>
+          <label><input type="checkbox" value="motion"> 电极运动突变</label>
+          <label><input type="checkbox" value="power"> 工频</label>
+          <label><input type="checkbox" value="quantization"> 量化</label>
+          <label>工频 <select id="sim-hz"><option>50</option><option>60</option></select> Hz</label>
+          <label>设定 SNR <output id="sim-snr-label" for="sim-snr">8 dB</output><input id="sim-snr" type="range" min="-10" max="26" value="8"></label>
+          <label>对照滤波 <select id="sim-filter"><option value="baseline">去基线</option><option value="notch">工频陷波</option><option value="lowpass">低通</option><option value="bandpass">近似带通</option></select></label>
+        </div>
+        <p id="sim-result" role="status"></p>
+        <canvas id="sim-wave" role="img" aria-label="加入合成噪声的心电波形"></canvas>
+        <canvas id="sim-after" role="img" aria-label="滤波后的同一心电窗口"></canvas>
+        <p>单向低通和陷波会改变相位。零相位基线估计读取未来采样，仅适用于离线演示。</p>
+      </details>
+      <div id="noise-results" class="noise-results"></div>
+      <section class="card noise-explain"><div><p class="eyebrow">怎样理解变化</p><h2>波峰长得像心跳时，电脑可能认错</h2></div><p>电极移动可让基线上下晃动，也可产生像心跳的尖峰。dB 表示信号与噪声的相对强度，这组数据中数值越低，加入的噪声越强。对齐两个画面可看出漏检与多检发生在哪里。</p></section>
+    </section>
+
+    <section id="view-research" class="view" aria-labelledby="research-title" hidden>
+      <div class="page-head"><div><p class="eyebrow">同一批心跳的参数对照</p><h1 id="research-title" tabindex="-1">多找几拍，代价是什么？</h1><p>改变检测检出倾向，看看多报与漏检如何变化，也可以对照四档真实电极运动噪声。</p></div><a class="action secondary" href="results/sensitivity-sweep.csv" download>下载全部扫描结果 <span aria-hidden="true">↓</span></a></div>
+      <section class="card research-controls" aria-label="研究筛选条件">
+        <label>评估场景<select id="research-scope"><option value="noise">同一记录的配对噪声时段</option><option value="heldout">四条留出记录</option></select></label>
+        <label>记录或噪声档<select id="research-record"></select></label>
+        <label>检测检出倾向<select id="research-sensitivity"></select></label>
+        <label>趋势图指标<select id="research-metric"><option value="f1">F1 · 综合表现</option><option value="recall">召回率 · 找回多少</option><option value="precision">精确率 · 多数是否对上</option><option value="fp">多报次数</option><option value="fn">漏检次数</option><option value="meanErrorMs">平均定位误差</option></select></label>
+      </section>
+      <div id="research-summary" class="research-summary" aria-live="polite"></div>
+      <div class="research-grid">
+        <section class="card research-trend"><div class="card-head"><div><h2>检出倾向变化带来的影响</h2><p id="research-series-note"></p></div></div><canvas id="research-chart" role="img" aria-label="两种方法随检出倾向变化的指标折线图。可点击选择检出倾向。"></canvas><div class="legend"><span><i class="key expert"></i>自适应斜率法</span><span><i class="key machine"></i>固定振幅法</span><span>空心点为仅用开发记录选出的参数</span></div></section>
+        <section class="card research-matrix"><div class="card-head"><div><h2>哪些场景更难？</h2><p>每格是自适应斜率法的 F1，紫到黄表示从低到高。可点击单元格，或用方向键移动后按 Enter 应用。</p></div></div><div id="research-heatmap" class="table-wrap"></div></section>
+      </div>
+      <section class="card"><div class="card-head"><div><h2>当前记录的逐参数数据</h2><p>定位误差只统计成功配对的心跳。此页用于探索变量，固定参数的结果见验证报告。</p></div><button class="action secondary small" type="button" id="research-export">导出当前记录 CSV</button>
+        <button class="action secondary small" type="button" id="research-json">导出当前视图 JSON</button></div>
+        <details><summary>分享当前参数</summary><label>视图链接 <input id="research-share" readonly></label></details><div id="research-table" class="table-wrap"></div></section>
+    </section>
+
+    <section id="view-report" class="view" aria-labelledby="report-title" hidden>
+      <div class="page-head"><div><p class="eyebrow">可复现的算法验证</p><h1 id="report-title" tabindex="-1">电脑数得准吗？</h1><p>用研究者给出的心跳标注当作答案，比较调参之外的四条记录，并对同一信号做噪声压力测试。</p></div><a class="action secondary" href="results/benchmark.csv" download>下载实验明细 <span aria-hidden="true">↓</span></a></div>
+      <div id="report-cards" class="report-cards"></div>
+      <div class="report-grid">
+        <section class="card"><div class="card-head"><div><h2>噪声与检测表现</h2><p>同一记录，同样的六个加噪时段。<abbr title="精确率与召回率的调和平均">F1</abbr> 同时考虑多检和漏检。</p></div></div><canvas id="report-chart" class="report-chart" role="img" aria-label="两种算法在原始与四个加噪级别中的 F1 对比。"></canvas><div class="legend"><span><i class="key expert"></i>自适应斜率法</span><span><i class="key machine"></i>固定振幅法</span></div></section>
+        <section class="card protocol"><p class="eyebrow">实验流程</p><h2>怎样检验电脑的答案</h2><ol><li><strong>两条开发记录选参数</strong><span>记录 100、101，给两种算法同样的搜索机会。</span></li><li><strong>四条留出记录算成绩</strong><span>记录 105、118、119、208。计算对上、多出和漏掉的数量。</span></li><li><strong>同一段信号换噪声强度</strong><span>原始 118 与 24／12／6／0 dB 的配对测试。</span></li></ol></section>
+      </div>
+      <section class="card"><div class="card-head"><div><h2>逐记录结果</h2><p id="report-table-help">默认显示留出记录。每个参考事件最多与一个检测匹配，允许 150 毫秒时间偏差。</p></div><label>场景<select id="report-scope"><option value="test">留出记录</option><option value="stress">配对噪声时段</option></select></label></div><div class="table-wrap"><table><caption>当前验证场景的逐记录检测结果</caption><thead><tr><th scope="col">记录</th><th>方法</th><th>对上</th><th>多出</th><th>漏掉</th><th>召回率</th><th>精确率</th><th>F1</th></tr></thead><tbody id="report-rows"></tbody></table></div></section>
+      <section class="card"><h2>留出记录的合并指标与宏平均</h2><p>按记录配对重采样 2,000 次。只有四条独立留出记录，区间用于说明有限样本下的波动。</p><div id="report-aggregate" class="table-wrap"></div><p id="report-paired"></p></section>
+      <section class="card"><h2>检测失败案例</h2><p>从工作台示例片段中挑选漏检、多报与定位偏差。事件类型体现匹配结果，具体形态和噪声原因需在波形中核对。</p><div id="failure-gallery" class="row"></div></section>
+      <details class="card" id="repro-info"><summary>复现信息与数据卡</summary>
+        <p>PulseLab 3.0.0。MIT-BIH Arrhythmia、Supraventricular Arrhythmia 与 Noise Stress Test 1.0.0，ODC-BY-1.0。PTB-XL 1.0.3，CC BY 4.0。公开资料已匿名，项目不尝试重识别。</p>
+        <p>MIT-BIH 主要反映特定时期的动态心电设备与入选人群。PTB-XL 来自历史临床记录，各标签与人群分布不等于筛查场景。</p>
+        <p>开发记录 100、101。留出记录 105、118、119、208。使用 MLII、150 ms 匹配容差、240 ms 不应期。重采样种子 20261216。</p>
+        <p><code>npm run benchmark</code>、<code>npm run validate:ai</code>、<code>npm run verify:data</code>。数据版本、预处理与校验见项目备份。</p>
+        <p><a href="docs/复现实验.md">处理参数、复现与引用</a> · <a href="../心电数据备份/校验清单.json">MIT-BIH 与噪声数据哈希</a></p>
+        <button id="report-export" class="action secondary" type="button">导出验证报告 JSON</button>
+      </details>
+      <div class="report-grid report-notes"><section class="card"><h2>术语小字典</h2><details open><summary>精确率（precision）和召回率有什么区别？</summary><p>精确率回答「电脑找到的事件中，多少确实对上了参考心跳」。召回率回答「参考心跳中，电脑找回了多少」。医学灵敏度等于召回率。F1 是精确率与召回率的调和平均。</p></details><details><summary>为什么会有宽波、提前的波？</summary><p>真实心脏电活动和电极观察方向都会改变波形。样本 119 用来观察有些心跳提前出现，样本 208 展示形态和间距可变化。网页保留来源标注，不给个人下诊断。</p></details><details><summary>怎样导入自己的研究用波形？</summary><p>使用等间距的 UTF-8 CSV，表头为 time_s,lead_1_mV，可加 lead_2_mV。采样率 100–500 Hz，时长约 2–120 秒。可先下载工作台中的示例。</p></details></section><section class="card"><h2>数据与文献</h2><ul class="references"><li><a href="https://physionet.org/content/mitdb/1.0.0/" target="_blank" rel="noopener">PhysioNet · MIT-BIH 心律失常数据集 ↗</a></li><li><a href="https://physionet.org/content/nstdb/1.0.0/" target="_blank" rel="noopener">PhysioNet · 噪声压力测试数据集 ↗</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/3997178/" target="_blank" rel="noopener">Pan 与 Tompkins · QRS 检测论文 ↗</a></li><li><a href="https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/electrocardiogram" target="_blank" rel="noopener">美国心脏协会 · 心电图说明 ↗</a></li><li><a href="docs/复现实验.md">处理流程和复现说明 →</a></li></ul><p>结果用于离线教学与研究，验证范围限于所列公开记录和指定噪声条件。</p></section></div>
+    </section>
+
+    <details class="card" id="glossary"><summary>心电与 AI 术语表、常见误解</summary>
+      <label>搜索术语 <input type="search" id="glossary-query" placeholder="例如 QRS 或 置信区间"></label>
+      <dl id="glossary-terms"></dl>
+      <p>P 波综合了左右心房的去极化。QRS 的尖锐程度随导联而变。T 波常较宽且不对称，多数导联与 QRS 主波同向。PR 间期从 P 波起点量到 QRS 起点，包含 P 波和 PR 段。标注者之间也可能有分歧。</p>
+      <details><summary>复核我的错题</summary><ul id="learning-mistakes"></ul></details>
+    </details>
+    <footer class="footer"><span><strong>PulseLab</strong>　医学人工智能导论</span><span>公开真实数据 · 本地离线 · 教学与研究</span><span id="offline-state" role="status" hidden></span><label>外观 <select id="theme-choice"><option value="auto">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option><option value="contrast">高对比</option></select></label></footer>
+  </main>
+</body>
+</html>

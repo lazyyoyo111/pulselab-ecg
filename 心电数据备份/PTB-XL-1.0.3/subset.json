@@ -1,0 +1,9237 @@
+[
+  {
+    "id": "P00001",
+    "path": "records100/00000/00001_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "LVOLT",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "308012fb657e1eea29a86902a8576e2e173594bd16f11ec1f45c7445cec97572"
+  },
+  {
+    "id": "P00002",
+    "path": "records100/00000/00002_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SBRAD"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b4c507d5e9b3350743b06ed3d91a33f35474b3ef873f09e1d7183fee44837346"
+  },
+  {
+    "id": "P00003",
+    "path": "records100/00000/00003_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8c6225e80417c1948dbab7ed263d45cf72dca02e60b55605f1664b63da313225"
+  },
+  {
+    "id": "P00004",
+    "path": "records100/00000/00004_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "2f712ca06ccccfc8078ea42d2ed14666f1735cf5114574c0e6dbcf293c72b667"
+  },
+  {
+    "id": "P00005",
+    "path": "records100/00000/00005_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b98bea6dae737218f8dce57ad474ac0e302c492839f76500888abfc6bbb9f35f"
+  },
+  {
+    "id": "P00006",
+    "path": "records100/00000/00006_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "e7dd672327ab62a8b4ddd18f1d64206971dd2f6e241b3e1db8090f37196dba24"
+  },
+  {
+    "id": "P00007",
+    "path": "records100/00000/00007_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b0c676a5ff8446c2e551991caa02475fd07660aee5af5c017525b124f8d17cfc"
+  },
+  {
+    "id": "P00009",
+    "path": "records100/00000/00009_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "025d88dbe60416c6658a514a5f7250f718c99da4c8acc2b989ed81c8cee865e8"
+  },
+  {
+    "id": "P00010",
+    "path": "records100/00000/00010_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "64a407d42f60568f789cb301e839018050af2c6e57e57c3cd24f815ced86b525"
+  },
+  {
+    "id": "P00011",
+    "path": "records100/00000/00011_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SARRH"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "309d05ea9bf37f6e2813f43444b52f7a240ac97fc4e4fca28ca6d6aa92b2a3e7"
+  },
+  {
+    "id": "P00012",
+    "path": "records100/00000/00012_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SBRAD"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b9481d97343019a75a165e7469a403af4a1874973a9b1e36f3f493080d7553ba"
+  },
+  {
+    "id": "P00013",
+    "path": "records100/00000/00013_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "dd740d47eb87b1a8c5b59e1d75829a1515d9169b79a32884ccda7a6cdfc9f959"
+  },
+  {
+    "id": "P00014",
+    "path": "records100/00000/00014_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a57a263ab3b39a1763b857c78c1db58f82c966e69e005591ee0cd61e285be17b"
+  },
+  {
+    "id": "P00015",
+    "path": "records100/00000/00015_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SARRH"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c36af7b061481e43458cc1a0f3e91d6f2fbf16b41fe1263e437f39751427e09f"
+  },
+  {
+    "id": "P00016",
+    "path": "records100/00000/00016_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "2a2c976e1f7cced72acfdba8e279f0259c3fc0a9a0e20a123d741757914958dd"
+  },
+  {
+    "id": "P00019",
+    "path": "records100/00000/00019_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5a9e8969cb3ac3d8710abd06fcc2e378e901a1729abc671c7a0b5a65d6a85641"
+  },
+  {
+    "id": "P00021",
+    "path": "records100/00000/00021_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d0487841bc593058b2acef95eb09c8fda09bf16c5f7761bbb036e563fa38eabb"
+  },
+  {
+    "id": "P00022",
+    "path": "records100/00000/00022_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "648d95c9aa2a9c03756aa69b69fb823f18807a66f42fa5d9ade60ebc069185a2"
+  },
+  {
+    "id": "P00024",
+    "path": "records100/00000/00024_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "176befab432b8cd9167d0e8ebb9896f7ef1317c699fcc6ba5cf330c888fc4772"
+  },
+  {
+    "id": "P00025",
+    "path": "records100/00000/00025_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cb766c0e80fa5f08f5fb038d351d1e95aedc0c5827e978817e8d315f2d577e98"
+  },
+  {
+    "id": "P00026",
+    "path": "records100/00000/00026_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NST_",
+      "DIG",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a7964548a611a5731a5f430f1bd8d09dc124c425d2e439029036cdbc349fd410"
+  },
+  {
+    "id": "P00027",
+    "path": "records100/00000/00027_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cf8e091ae0d032fab23cdc8ca1bf983ff9b2b24fe60f60a2b3f878fac74660d3"
+  },
+  {
+    "id": "P00029",
+    "path": "records100/00000/00029_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "396de5a4201aa6fe504e0843235ae32f3402cb67e22960a7124d07e52d2d349e"
+  },
+  {
+    "id": "P00030",
+    "path": "records100/00000/00030_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "LVH",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "30747702445ecea190b8a9f3ca7bad396465d105882e56d35d88142ceaf58659"
+  },
+  {
+    "id": "P00031",
+    "path": "records100/00000/00031_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a35c1ab0885e2d40b30be16a670f8b0d32302c3c3a9389f89b484b180f779554"
+  },
+  {
+    "id": "P00032",
+    "path": "records100/00000/00032_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LPFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "7ae5cd84f8fa0e87763902f12480bcce81ab9a5429826f8baa26a0b9e9bf97bb"
+  },
+  {
+    "id": "P00033",
+    "path": "records100/00000/00033_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8707010f73118a8691484bd9ff81e306d02538ccbf743d28d70d66f22abc1d69"
+  },
+  {
+    "id": "P00035",
+    "path": "records100/00000/00035_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9e2b67bf3936471f2f66e7766a79c94559992e4241ae3ac441d2903ca3cbedc8"
+  },
+  {
+    "id": "P00036",
+    "path": "records100/00000/00036_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "6de1af4da1d80505b2d2efb569f23f025916cc4786d6d8c18390df191e5a0f07"
+  },
+  {
+    "id": "P00037",
+    "path": "records100/00000/00037_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SARRH"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "981e35464f475b2db3f09f1291d2225761f406932ab077fdd604d940b292c0b5"
+  },
+  {
+    "id": "P00038",
+    "path": "records100/00000/00038_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d64485a78a31d5fd78f8827f37f6cad86e1cf2a100846419155b854d9f6995d1"
+  },
+  {
+    "id": "P00040",
+    "path": "records100/00000/00040_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d0aee7c8e117c8c7ebd522630d3394f26216aa7990cff426424823bdf72b1b05"
+  },
+  {
+    "id": "P00041",
+    "path": "records100/00000/00041_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "e14cdca2c8b886c4ada83f78074d68972a93bc3a942f15d32c76cc341102aa5f"
+  },
+  {
+    "id": "P00042",
+    "path": "records100/00000/00042_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "bb2efbac6a9d295e3755c232b3bae177066afdc621f640f0f43fece8ab9e0884"
+  },
+  {
+    "id": "P00043",
+    "path": "records100/00000/00043_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "596d9bd02a11a258a335e492701e49ad6d9099632ada19ed25d1bf37ebd2eb7e"
+  },
+  {
+    "id": "P00044",
+    "path": "records100/00000/00044_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d3d47b55f7492f32d79629b7f6f71d7b5605f0eb8ba1a7eed36f99b6a782e875"
+  },
+  {
+    "id": "P00045",
+    "path": "records100/00000/00045_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "IRBBB",
+      "RAO/RAE",
+      "RVH",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "674fb8837e6e465fc0ec6481f0d92dcbd10fac79406029f840009c558c07eca3"
+  },
+  {
+    "id": "P00046",
+    "path": "records100/00000/00046_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9b4b6a2d22bc00e7505a7685b821a02f1e814c8eb4437f297c04a073f8c03ec4"
+  },
+  {
+    "id": "P00047",
+    "path": "records100/00000/00047_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d28ea4da8031e4840680de0b24e001c457a4be37e93bc4c1ed8595a76557a301"
+  },
+  {
+    "id": "P00048",
+    "path": "records100/00000/00048_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "f925da55994593f10159773210886b67e24656f49ca57d79c9e066a036d4019d"
+  },
+  {
+    "id": "P00049",
+    "path": "records100/00000/00049_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "IVCD",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "00c247f5f4d5f62ccb7b031bf5e0de4dc1a74d82a2ff6cb6d7f1f8805d486800"
+  },
+  {
+    "id": "P00050",
+    "path": "records100/00000/00050_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LMI",
+      "IVCD",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b1666e9c9b7d5af2b4e9778d42cc4b7005e45903768637113d5da6229e7c66ee"
+  },
+  {
+    "id": "P00051",
+    "path": "records100/00000/00051_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c0770f1e2be57124a5a9c8fa7adc766b028e707fc667e2361951aec5625db8a1"
+  },
+  {
+    "id": "P00052",
+    "path": "records100/00000/00052_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "IRBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "e4db80db0639272db52ce6222aa5fa3a491eb0a9855c7719711302e1ab229f24"
+  },
+  {
+    "id": "P00053",
+    "path": "records100/00000/00053_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "671ac0230fa6d1cfa2ea771ffe633aa8c65f695ba4ad66ca1928dab2e4739478"
+  },
+  {
+    "id": "P00054",
+    "path": "records100/00000/00054_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "adb6babde51f80ced4f1b426341bd30744df084eba7af19210dffc656cb86810"
+  },
+  {
+    "id": "P00055",
+    "path": "records100/00000/00055_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "eb2edbec60018ac792535f33d66627965c39858731c5b3e2da594e488634b384"
+  },
+  {
+    "id": "P00057",
+    "path": "records100/00000/00057_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5385b62d6425b520426a229d6824d6822b2735bc3c6e8cfa068696eca332e9a7"
+  },
+  {
+    "id": "P00058",
+    "path": "records100/00000/00058_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b78534b6027f113c5e44fcf4d68f97f6f7b5a6a220aad3877e9c9985536732a0"
+  },
+  {
+    "id": "P00059",
+    "path": "records100/00000/00059_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "27d455341c7e6e245534e40dcd4846aca9415815b57e245c318c97753cb9b667"
+  },
+  {
+    "id": "P00060",
+    "path": "records100/00000/00060_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "87bf1101b7703551500a316725716711075f2090b6b7186ec908e6a0d854f78f"
+  },
+  {
+    "id": "P00061",
+    "path": "records100/00000/00061_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "50804c3f4568095f803c93d2b4243a74a414e9dd374299eaadb14f703b79e0cc"
+  },
+  {
+    "id": "P00062",
+    "path": "records100/00000/00062_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "ABQRS",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "1d4201cfdb9939927269cc98e2b469ae9f986d49dfb183d06f230b3be3e5cb2b"
+  },
+  {
+    "id": "P00064",
+    "path": "records100/00000/00064_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "1a1debcd94d1135305ce476c3f5d7bf9017f9abcc07d3e47987b55b3bf5d5524"
+  },
+  {
+    "id": "P00065",
+    "path": "records100/00000/00065_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "IRBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cc27be752c3f702364dcf4089070077e79285ddfb76c8d42aea632d74ef23935"
+  },
+  {
+    "id": "P00066",
+    "path": "records100/00000/00066_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3624659fbc4ceeb8a931ab814944832832451d966caed8695972f36e6612eb62"
+  },
+  {
+    "id": "P00067",
+    "path": "records100/00000/00067_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c4ebd82d51d811a1cb7eb75d516c1f23ca46623fc142e5deffdb57671ca7f759"
+  },
+  {
+    "id": "P00068",
+    "path": "records100/00000/00068_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "2ada0c3c727301343150003fe6e63397de2e0f7862f44f13963fce21f83590b2"
+  },
+  {
+    "id": "P00069",
+    "path": "records100/00000/00069_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SBRAD"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b1c6006b9d4d032b1254c6f36ff74283fe9389098e020ee32f5104adfda37b97"
+  },
+  {
+    "id": "P00070",
+    "path": "records100/00000/00070_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cf6e5e83f4730b8669e1b70977a51f781251642b82666f47222db817134cfbde"
+  },
+  {
+    "id": "P00071",
+    "path": "records100/00000/00071_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "36ae1aafbc6b4e5e7958d743159d069ca1a130d5b668210bd9dcd0323442d6b2"
+  },
+  {
+    "id": "P00072",
+    "path": "records100/00000/00072_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "ABQRS",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9dfd7f02a61a5eea862f0ffbdf7029c1564eb4f97c21e3c2ea680285355f026f"
+  },
+  {
+    "id": "P00073",
+    "path": "records100/00000/00073_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "ABQRS",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "75c3373432fb5e7f51d23dacaaa36b0ed73da235bae2e50f289970d5bbe90ed3"
+  },
+  {
+    "id": "P00074",
+    "path": "records100/00000/00074_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cc8e2ca5b6104c442c445929c069e5115193cdb8ed8f24608a28633c332047c1"
+  },
+  {
+    "id": "P00075",
+    "path": "records100/00000/00075_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "27d565d832ae120b01542dc885b0d29a650f5c5901723994289749c86e098748"
+  },
+  {
+    "id": "P00076",
+    "path": "records100/00000/00076_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SARRH"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "280211105a509ca51258d380560eeeb92e70c30371b58c1bf58d9ba4df0e4f92"
+  },
+  {
+    "id": "P00077",
+    "path": "records100/00000/00077_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "AMI",
+      "IRBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "ca9001aabec55ef26176bd81a76d94392b3e023f93d5881ae122380fb25d5da9"
+  },
+  {
+    "id": "P00078",
+    "path": "records100/00000/00078_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SBRAD"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9a2eb8b84cbeb146b503a765f58c9569487ed51fe25fa78a8075cc23bf58985d"
+  },
+  {
+    "id": "P00079",
+    "path": "records100/00000/00079_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "e33a080cf1aa74d2e4b41cc8415d37577b0e54f94c5a69e2d8c443143816e369"
+  },
+  {
+    "id": "P00080",
+    "path": "records100/00000/00080_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "2659d11053d219339c07440bbf396ccb66d3b92599a2c8ddcf38e9abd1988fbd"
+  },
+  {
+    "id": "P00081",
+    "path": "records100/00000/00081_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "e2b25471eaaf4410bb6a52a2918b332916d0ec0b9a1d7519384285c3814a1093"
+  },
+  {
+    "id": "P00082",
+    "path": "records100/00000/00082_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "39819432a95f5f9bee8fc2b54a1335127b4b31b3e821e9d1c68930659231b207"
+  },
+  {
+    "id": "P00083",
+    "path": "records100/00000/00083_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "43dc5018cc5f030b17f08d8b909ffda78fe947c7fca70a2d84c7a003022a987b"
+  },
+  {
+    "id": "P00084",
+    "path": "records100/00000/00084_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "283a243a3b8bcfbd33a0893bd6b755c5607d627de54b1ebc53d9b3c83faf04cc"
+  },
+  {
+    "id": "P00085",
+    "path": "records100/00000/00085_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cebf0d01deaff996d4401e53ac389263a92b71cda5d5015ba83c10436570ff46"
+  },
+  {
+    "id": "P00086",
+    "path": "records100/00000/00086_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "6dc19d333206cd106bf93d2bcba2871b880ae079f2e9c0f8b6fe1b7751ccc05e"
+  },
+  {
+    "id": "P00087",
+    "path": "records100/00000/00087_lr",
+    "groups": [
+      "CD",
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "IRBBB",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3a22c92e022962a2a38b4cf15b861f6e7b91ec165bed88af79273f6d732d5b0e"
+  },
+  {
+    "id": "P00088",
+    "path": "records100/00000/00088_lr",
+    "groups": [
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "SR"
+    ],
+    "category": "NORM",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "be9f91ab9060a1c90f6773f436e6a2384a25c3cbaa8a970b8470037159145817"
+  },
+  {
+    "id": "P00096",
+    "path": "records100/00000/00096_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "LVH",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "f9beda042cf016801a866980c9f367fe1f9a10395e71857fd982a2580d439cda"
+  },
+  {
+    "id": "P00102",
+    "path": "records100/00000/00102_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "ISCAL",
+      "1AVB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "364ac5a2ea1d24b53e6ad4c6bd853011367493278c4b3573f5b0b5a350b1e1ac"
+  },
+  {
+    "id": "P00103",
+    "path": "records100/00000/00103_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "IMI",
+      "LAFB",
+      "ABQRS",
+      "STACH"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cd2de2aa8b40ff6a5d5f23d00cb4a836ba76d694e0f2b25b5439baac32523147"
+  },
+  {
+    "id": "P00116",
+    "path": "records100/00000/00116_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "31f5c6de8d5933fd01adf4bafe0ba3c2ea26da6a6644d9125bbddc2991fdad7e"
+  },
+  {
+    "id": "P00127",
+    "path": "records100/00000/00127_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "521bcd0a034ac7ee19d47ec766b19f5eec48d44ffc190b41f99c8d281fcebef8"
+  },
+  {
+    "id": "P00128",
+    "path": "records100/00000/00128_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c987d6c32b442da7243c0d848492a81146ea8a15b1a06572890bb919d46a960c"
+  },
+  {
+    "id": "P00133",
+    "path": "records100/00000/00133_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "6579c88f51780388d819b2e92546d570a0ed5dae7eb89cbd7ea80352150ca005"
+  },
+  {
+    "id": "P00134",
+    "path": "records100/00000/00134_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3844af43c9b738549acc6a1c33881b60686f3b9d7050e5ad3987eb5fa1daf484"
+  },
+  {
+    "id": "P00135",
+    "path": "records100/00000/00135_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "ISCAL"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b46b1db01ca979097c2f13c1f4955f8c253a11e33b284346dfdaaa1edbf33369"
+  },
+  {
+    "id": "P00138",
+    "path": "records100/00000/00138_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "LVH",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5be5bfa33ec81be868c54b836a36c0ed4d9897b7f5e8d5929ca13edd6d5d3492"
+  },
+  {
+    "id": "P00146",
+    "path": "records100/00000/00146_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "ISCLA",
+      "SEHYP",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "f530b872bb7cefd1248da637bcf18f07c190ea01b36756b1b7afc953d223966d"
+  },
+  {
+    "id": "P00148",
+    "path": "records100/00000/00148_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "96eca94143b56cd23643cdf15a5337d0434c3453010253adf21e15bc4bd2a75b"
+  },
+  {
+    "id": "P00152",
+    "path": "records100/00000/00152_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "LMI",
+      "ISCIL",
+      "AFIB"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c6bd6deb5786715f29e00026f5bb1c28025dd23d04cfc8242c1620bae7bd5fba"
+  },
+  {
+    "id": "P00154",
+    "path": "records100/00000/00154_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "IRBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9b970d9b5bac042b86e07a5bc8e96a3ce1bb24136d9357a05792dca8bb0a6c9a"
+  },
+  {
+    "id": "P00157",
+    "path": "records100/00000/00157_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9df3b0e0c18ae0ca709a2d56d6c2414ca4fb5b94431e2a0fad79d50adff222c7"
+  },
+  {
+    "id": "P00160",
+    "path": "records100/00000/00160_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NST_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "592c6f42f1c023b017e76631d28aa4e71f9ff07a833a9962162645699daabed8"
+  },
+  {
+    "id": "P00162",
+    "path": "records100/00000/00162_lr",
+    "groups": [
+      "CD",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LAFB",
+      "LVH",
+      "ISC_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "1ea9403048556713fc80a59625b94737fba092e77f957fc2b02f3b3135891476"
+  },
+  {
+    "id": "P00164",
+    "path": "records100/00000/00164_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "ISCAL"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a968630dc3e7ca61840da1784ca757acb9b6bf20bdc3ec6562e2373efe601e7b"
+  },
+  {
+    "id": "P00167",
+    "path": "records100/00000/00167_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "ISCAL",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "f39a063f9e06883ef6e6036d859f69942741a89972b20625ccecbd58f0a23fbd"
+  },
+  {
+    "id": "P00169",
+    "path": "records100/00000/00169_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "IRBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "1d962bb60d5d9016d09fe2e20901b848d86626e4d6e47ceb26d317611686cf76"
+  },
+  {
+    "id": "P00170",
+    "path": "records100/00000/00170_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NST_",
+      "PVC",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "7d9832b714d6ec5bbb6a1a23844620965de1c8ab9f727a78a925f82e6039878a"
+  },
+  {
+    "id": "P00171",
+    "path": "records100/00000/00171_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "ISCIL",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9389aa617522a49d5d66cebd8e92cfba3953f58306f5da6690836a9c22e3686c"
+  },
+  {
+    "id": "P00172",
+    "path": "records100/00000/00172_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "CRBBB",
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "1b2271b34a0fd9879c2a89152b48c16d43a1cd7568d0654e0805b21dbba29c1a"
+  },
+  {
+    "id": "P00173",
+    "path": "records100/00000/00173_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "81d1d50021a06bd796aa4a90145cc567fa0d695b68ffa4cf9c799513f7145d6d"
+  },
+  {
+    "id": "P00177",
+    "path": "records100/00000/00177_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8bc06367c97f41385dc84b04c9e219b9af1f8a298cc7bd3cee981e57d3c4f67e"
+  },
+  {
+    "id": "P00180",
+    "path": "records100/00000/00180_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "CLBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "4e408bd1a6f7756d036745df228bc7f0913918fae62a1b01c4c31196d48005b8"
+  },
+  {
+    "id": "P00182",
+    "path": "records100/00000/00182_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "ASMI",
+      "LAFB",
+      "1AVB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "bce614cdc865778fc83387878bda57806ec1df24678eb6eb3c2d4be26c850f22"
+  },
+  {
+    "id": "P00184",
+    "path": "records100/00000/00184_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ILMI",
+      "ASMI",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9695ade0cbea45ce6c7bb43ea9e1169f9bc7013a4f98a7a1878021d7a86b2641"
+  },
+  {
+    "id": "P00186",
+    "path": "records100/00000/00186_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "ISCAS"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c8b7745f831407c0e6724dc4b2b89777008f4046cae60f7b3d077cfb276c2f20"
+  },
+  {
+    "id": "P00188",
+    "path": "records100/00000/00188_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "IRBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "af7efa2dc92ce5bdb79a93eca45eac81a15256efe5ff6f96db62dab8b9231ff7"
+  },
+  {
+    "id": "P00191",
+    "path": "records100/00000/00191_lr",
+    "groups": [
+      "CD",
+      "HYP"
+    ],
+    "tags": [
+      "LVH",
+      "1AVB"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "e618f796bb6e31bfdaba6cce65821f241b883b4db3822192d47917d11a5dcd59"
+  },
+  {
+    "id": "P00192",
+    "path": "records100/00000/00192_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "IRBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "1f4425c8fdd991828eb4ee67dfa295422222e9a643a7e07d73cbccf2725e0d19"
+  },
+  {
+    "id": "P00195",
+    "path": "records100/00000/00195_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "CRBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3b34f7abb006f44a80e7d8fc31d00d3be84781d12a0e47b56081428e8d1fc524"
+  },
+  {
+    "id": "P00199",
+    "path": "records100/00000/00199_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "AMI",
+      "RAO/RAE",
+      "ABQRS",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "75c6304a0284a8398928e7e0c101c7b73d57cd2bad180d7b8850f7b5dfaccd1e"
+  },
+  {
+    "id": "P00209",
+    "path": "records100/00000/00209_lr",
+    "groups": [
+      "CD",
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "1AVB",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b33211758382a095f8599605eb1ac4afccbdbe49dae54d87d17bf275153536ec"
+  },
+  {
+    "id": "P00210",
+    "path": "records100/00000/00210_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9ea4b1031e09635cb1bcf27710af139fa9fda070706759c33b754e0f789c0a37"
+  },
+  {
+    "id": "P00217",
+    "path": "records100/00000/00217_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "074adb18b69d33acbe2544cd507560a736e1120daf786df21fec5608260420b3"
+  },
+  {
+    "id": "P00218",
+    "path": "records100/00000/00218_lr",
+    "groups": [
+      "CD",
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "1AVB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "62efa0d5163f71a72d14c04edf200fbf876368b71fed1f127bedff06272f7761"
+  },
+  {
+    "id": "P00220",
+    "path": "records100/00000/00220_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "ABQRS",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "770d9166bea1904e3631e477296d5ee4b0fdee3d782b02a6f97ab077152a5190"
+  },
+  {
+    "id": "P00222",
+    "path": "records100/00000/00222_lr",
+    "groups": [
+      "CD",
+      "HYP"
+    ],
+    "tags": [
+      "RVH",
+      "RAO/RAE",
+      "IRBBB",
+      "ABQRS",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "24aa220e331d287fe32f6431df340809b97aff08203774e4e4cc0e432d35a98e"
+  },
+  {
+    "id": "P00223",
+    "path": "records100/00000/00223_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "ae23007323bbca7f0d214d09b425310fffd4f7a4f7ebb00e1db4c7e39c8287e0"
+  },
+  {
+    "id": "P00226",
+    "path": "records100/00000/00226_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5ff3e86771487b57555bce2276924e8b1e85a2cbe906db2c6ca2490f3864cf74"
+  },
+  {
+    "id": "P00234",
+    "path": "records100/00000/00234_lr",
+    "groups": [
+      "CD",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "IMI",
+      "ANEUR",
+      "1AVB",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "dd6238e0267cef6b6047c0cde50c0b509febf51f7cd9a333724658bbcd09dca8"
+  },
+  {
+    "id": "P00235",
+    "path": "records100/00000/00235_lr",
+    "groups": [
+      "CD",
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "LAFB",
+      "SBRAD"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "19f2bcfca26a44139731e57c6672cdc181a5c859a23437fc6ad1ef5fcd49dcdf"
+  },
+  {
+    "id": "P00236",
+    "path": "records100/00000/00236_lr",
+    "groups": [
+      "CD",
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "IRBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "322fc5f238129ea068c8848ef3061c648fa11a93f81123c8f275857299e46a8e"
+  },
+  {
+    "id": "P00238",
+    "path": "records100/00000/00238_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "70e379ab1aa9b32d56fa4c6df0d3b3e84276d3fb06997de64cc98b0392aae1e7"
+  },
+  {
+    "id": "P00255",
+    "path": "records100/00000/00255_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "IRBBB",
+      "PVC",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "bc188287e97de68846a3131a64e0261b60bbcf748ec0fe03005f8c08db33bbe4"
+  },
+  {
+    "id": "P00256",
+    "path": "records100/00000/00256_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "CLBBB",
+      "PVC",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c2bc6f7401e23136b06be1db2b5b53ef0cf369044bd70ce2163e576fec24a4d1"
+  },
+  {
+    "id": "P00257",
+    "path": "records100/00000/00257_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "IMI",
+      "PAC",
+      "LOWT",
+      "STD_",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "017ed5c34aa7ec59d4b7fdc88ab860462129fd363fec410c1a5535195d5d4fda"
+  },
+  {
+    "id": "P00258",
+    "path": "records100/00000/00258_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "NDT"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a1e9b02f80023c0744d5b003f7bc00d49afe6e017a1940fba45d0d90f5a0b7cb"
+  },
+  {
+    "id": "P00259",
+    "path": "records100/00000/00259_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "ISCIL",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "f770c550bada4388009bd480bdcc45ed990344c9f06d08dacc92b3bf4251733a"
+  },
+  {
+    "id": "P00260",
+    "path": "records100/00000/00260_lr",
+    "groups": [
+      "CD",
+      "STTC"
+    ],
+    "tags": [
+      "LNGQT",
+      "LAFB",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3f27a344e522fc8cedc90f184d986216c042d02477bb9f17cb00056f24bb8c05"
+  },
+  {
+    "id": "P00261",
+    "path": "records100/00000/00261_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "EL",
+      "NT_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "69dbfd30805b173171a0fe7ff16b9355512d7460ca2fc72efd146fb359a9bbca"
+  },
+  {
+    "id": "P00266",
+    "path": "records100/00000/00266_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ALMI",
+      "IMI",
+      "LAFB",
+      "PVC",
+      "ANEUR",
+      "QWAVE",
+      "INVT",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "f278a7c744b9be992f143488f7be9ea9b05074c472061fcac8bc99975050fe73"
+  },
+  {
+    "id": "P00269",
+    "path": "records100/00000/00269_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "CRBBB",
+      "PAC",
+      "LPR",
+      "QWAVE",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "f82703adcf888a616269eacc98544fea83e1ac0b70be7e8d905a4e6c7dcc0504"
+  },
+  {
+    "id": "P00270",
+    "path": "records100/00000/00270_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "IMI",
+      "STACH"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "22fbeab8d12b299a652440bca3cda086479b0f5fb19f4c1422bc72cfa8b75227"
+  },
+  {
+    "id": "P00271",
+    "path": "records100/00000/00271_lr",
+    "groups": [
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "PAC",
+      "STD_",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "4ea6f8d26a97af60b8edb11b160196cf5acbf9899bd2b034b8b49dc29c7be043"
+  },
+  {
+    "id": "P00273",
+    "path": "records100/00000/00273_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ISC_",
+      "LVH",
+      "VCLVH",
+      "STD_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8421c74ee460b77cbb7552253a49acb652a1e28a98a5fab16aff840848ec43be"
+  },
+  {
+    "id": "P00274",
+    "path": "records100/00000/00274_lr",
+    "groups": [
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "LAO/LAE",
+      "VCLVH",
+      "INVT",
+      "STD_",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a2f5b27d4713cde9495ae20b3d63b20b1433b525c33193df784b466126e15359"
+  },
+  {
+    "id": "P00276",
+    "path": "records100/00000/00276_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "NT_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b52a618fdb325063469af0722e2626a390d2b8fbbe8b1261ed6c4e275429cc02"
+  },
+  {
+    "id": "P00282",
+    "path": "records100/00000/00282_lr",
+    "groups": [
+      "CD",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "ILBBB",
+      "LVH",
+      "ISC_",
+      "PVC",
+      "AFIB"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9871bd3df33e315bc5c1c2218f17809ca95ca988f4c661e76d135e6344b30335"
+  },
+  {
+    "id": "P00284",
+    "path": "records100/00000/00284_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "DIG",
+      "VCLVH",
+      "STD_",
+      "SBRAD",
+      "SARRH"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d3bbd1bf347636e8285812a487f0604b26e95388f290164fd2b3f6c531c0a84a"
+  },
+  {
+    "id": "P00285",
+    "path": "records100/00000/00285_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "7d18bd49963ef4652959756617f3aa5ddf44f06b8037be6a89bc86303cc5c63a"
+  },
+  {
+    "id": "P00286",
+    "path": "records100/00000/00286_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "CLBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "2dc0c67af07225fa44f38d8a46a3bfd74f05c8f3fa390cd6bcdf916bb9c5fb17"
+  },
+  {
+    "id": "P00287",
+    "path": "records100/00000/00287_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "ASMI",
+      "CLBBB",
+      "PVC",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3cf8e3f217bee9e35cc8f74248f0483de151398ced9b148bae465529bba8fd50"
+  },
+  {
+    "id": "P00290",
+    "path": "records100/00000/00290_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8eaeb208299052aec2ee9b8727a370d70eb7a88eb8afe89941771dcba0e9009d"
+  },
+  {
+    "id": "P00291",
+    "path": "records100/00000/00291_lr",
+    "groups": [
+      "CD",
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "IRBBB",
+      "HVOLT",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "462373c7e5cf439dbf402426e32640442722113bb17f81a3d9e2f79fe7d2c926"
+  },
+  {
+    "id": "P00294",
+    "path": "records100/00000/00294_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "ISCIN"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "dcd02bc1f95009e70de9d9e746af9f2beb4251a42a87cb1e5fb0118818924508"
+  },
+  {
+    "id": "P00295",
+    "path": "records100/00000/00295_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NST_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5ec56bdf5757bbea644a9837b983c223cede60d651bf6aac8e138052b86f29c0"
+  },
+  {
+    "id": "P00296",
+    "path": "records100/00000/00296_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "STD_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3a0c36ac12c25fed2d9701a2b05e6aecfda7213f81dee4cf436e73fc001e83c5"
+  },
+  {
+    "id": "P00299",
+    "path": "records100/00000/00299_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "LAO/LAE",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "10ba58639e6f589c4b486fa8dea0b14a942718438a04dcb1a7b57680b35d7437"
+  },
+  {
+    "id": "P00305",
+    "path": "records100/00000/00305_lr",
+    "groups": [
+      "CD",
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "LAFB",
+      "NT_",
+      "SARRH"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "6dccd49cfebbabea89315413c3ed4a74d3ee72316ee267064f27636ba0d43c5c"
+  },
+  {
+    "id": "P00306",
+    "path": "records100/00000/00306_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "95acd34c2f16ec586e095e832e273ba8654562ab9676c8c7e0dbf61115e0ba3b"
+  },
+  {
+    "id": "P00307",
+    "path": "records100/00000/00307_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "INVT",
+      "STD_",
+      "AFIB"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "531a88eb4c4b712c0ea936c929fde02ed22628bedaa84ea8d69c7ebd73f8c922"
+  },
+  {
+    "id": "P00310",
+    "path": "records100/00000/00310_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "CRBBB",
+      "QWAVE",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b51fdba52f97f76ca0b8527e945530664e0f6e1eceeebc935f59c47558b8896e"
+  },
+  {
+    "id": "P00316",
+    "path": "records100/00000/00316_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "EL",
+      "PVC",
+      "PAC",
+      "VCLVH",
+      "STD_",
+      "SARRH"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "af7db7256ff00e2fdab6fe1a00ec22044df684ab2be6f351d7b6b7fc27f12db1"
+  },
+  {
+    "id": "P00318",
+    "path": "records100/00000/00318_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "DIG",
+      "STD_",
+      "AFIB"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "44bc0750cb134952c38d6633cd9a38bf401dc32eb3a576a0ca5ca4c56248f5ef"
+  },
+  {
+    "id": "P00320",
+    "path": "records100/00000/00320_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "LNGQT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "6724ac89ef7ad916344b0d8d99d5274c0f40a113eca14dbb5422cb1d07ae8914"
+  },
+  {
+    "id": "P00325",
+    "path": "records100/00000/00325_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "QWAVE",
+      "LOWT",
+      "STD_",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "f2f8fd6537b041d263d741a275b492a7521e4c68b4458209eb154ffc95542b99"
+  },
+  {
+    "id": "P00328",
+    "path": "records100/00000/00328_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SARRH"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cf04f2a9c0beeb64cb7037d6da38cf1f3bfdfcc12a20b526ae75bf597bfe0b6d"
+  },
+  {
+    "id": "P00329",
+    "path": "records100/00000/00329_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "NT_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "0de4f11e85b713d36236948046d48025d803c46aab11bf477f591383a198d021"
+  },
+  {
+    "id": "P00331",
+    "path": "records100/00000/00331_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c43cbb9728b3a94737d7473a29ffd7131d02b70128e2a72accc755302be1aa03"
+  },
+  {
+    "id": "P00337",
+    "path": "records100/00000/00337_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "NDT",
+      "LOWT",
+      "STD_",
+      "AFIB"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a74446ec6ad1e9415ef67ea6ee4e46c0cf6b3d5c5f14be97487ce2b950785c91"
+  },
+  {
+    "id": "P00338",
+    "path": "records100/00000/00338_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "CLBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "6c3e03b946afb4e36b49130f1960666d407ea40306d317c22ff6c3ece474e1f0"
+  },
+  {
+    "id": "P00341",
+    "path": "records100/00000/00341_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "STD_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3e10e1784b50bc60863d33e10b8217114b0e29d32f75dd1e96e0c78a1cea0c70"
+  },
+  {
+    "id": "P00344",
+    "path": "records100/00000/00344_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "NT_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b7e82f3b34a9c1db49017855fdb27ac8e0d1aa43afffb982845cebb14d99da27"
+  },
+  {
+    "id": "P00348",
+    "path": "records100/00000/00348_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "LVOLT",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9ebd1ce115487307f13ca5cb7c80123e531fe931a252af1ffff925f8c04e7086"
+  },
+  {
+    "id": "P00349",
+    "path": "records100/00000/00349_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ISC_",
+      "LVH",
+      "IVCD",
+      "PVC",
+      "STD_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "4112d18a86c043334a622a4ba65b03b2a3e1c07e9322553725a0acca294ea1f5"
+  },
+  {
+    "id": "P00350",
+    "path": "records100/00000/00350_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SARRH"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d89d3bc45c9030a7956c0e73b777710c3b0f03575d6f541c5623ea1462d2fc68"
+  },
+  {
+    "id": "P00357",
+    "path": "records100/00000/00357_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a8f5fc5c89393d064f7173784d82718a3acb5d35d54a7a9fd7a14f39376ec188"
+  },
+  {
+    "id": "P00362",
+    "path": "records100/00000/00362_lr",
+    "groups": [
+      "CD",
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "IRBBB",
+      "SARRH"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b9a4c395fc934eb71287d38a767db2c752315f226445f7f3eed791b92ace8d77"
+  },
+  {
+    "id": "P00363",
+    "path": "records100/00000/00363_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "PVC"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5db273089673829ac11ea5270bc308f72ed3d554598b302ba2cbeefd0deac88f"
+  },
+  {
+    "id": "P00369",
+    "path": "records100/00000/00369_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c20f445a3521fc598bbd6b7a344c7d643c7fdefadee00dcb68d7ac203f0059e5"
+  },
+  {
+    "id": "P00377",
+    "path": "records100/00000/00377_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LPFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "97135141196ce24246a1a65b2b0b08ae8b4f8809196e8f6724632608701d5b66"
+  },
+  {
+    "id": "P00383",
+    "path": "records100/00000/00383_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "LVH",
+      "ISC_"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "2bb318b49ce2471ecc0c20d617000fb2541a3e286bb58bed5af522da2143922d"
+  },
+  {
+    "id": "P00386",
+    "path": "records100/00000/00386_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "154560cd09368580c4123e43c22576d165c696eff1ea3ded04bab2bfbbbfcfcd"
+  },
+  {
+    "id": "P00388",
+    "path": "records100/00000/00388_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NST_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "949c1b4db2848b25b31856c726783d57b34de120fe6dfab40ae8c57ea487f94f"
+  },
+  {
+    "id": "P00390",
+    "path": "records100/00000/00390_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "f63d8b055a052874280d238bf4023bda37b3dc4a0040d917f4b4a444357ec184"
+  },
+  {
+    "id": "P00400",
+    "path": "records100/00000/00400_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "0193a62aba068b7a8f7d2178d9c8e8f840200bcf81a655a6958c6bc3d9772b64"
+  },
+  {
+    "id": "P00408",
+    "path": "records100/00000/00408_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "NT_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b2a052091c1df724cafded1c42d09ce07516b059155ccbb5b17cdf2981c6fada"
+  },
+  {
+    "id": "P00409",
+    "path": "records100/00000/00409_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LMI",
+      "IVCD",
+      "NT_",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d4ab953a19abb6eaa214ddb16fc93e7fb0b271fa9592d701cd5c9d7a576b9b2a"
+  },
+  {
+    "id": "P00412",
+    "path": "records100/00000/00412_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "NST_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d9d6daacdd4b97c59bdde580a0f7fca78aee5078b95cc6cd194cc1b59481cf95"
+  },
+  {
+    "id": "P00413",
+    "path": "records100/00000/00413_lr",
+    "groups": [
+      "CD",
+      "STTC"
+    ],
+    "tags": [
+      "ISC_",
+      "IVCD",
+      "1AVB",
+      "LPR",
+      "PVC",
+      "LOWT",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cd9be9e8caf3a8596dde73cc5905c586ed4ab451231b8e6826c8525583894e94"
+  },
+  {
+    "id": "P00414",
+    "path": "records100/00000/00414_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "INJAS",
+      "INJAL",
+      "LVH",
+      "VCLVH",
+      "STD_",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9d2de092020c5e84a65f894c768f52993d3285ce4ed333a9a0d19f45097d3224"
+  },
+  {
+    "id": "P00415",
+    "path": "records100/00000/00415_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a5fc66c441399634059c62495e0f5db7dc35c40cc77d614bdf3dfe80ca0f4e89"
+  },
+  {
+    "id": "P00416",
+    "path": "records100/00000/00416_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "ISCIL"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8d1a2b1813f80ae4b65f0ba2f3ede273ccf367e361646d2b47d30c8e5bd5cc27"
+  },
+  {
+    "id": "P00420",
+    "path": "records100/00000/00420_lr",
+    "groups": [
+      "CD",
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "IRBBB",
+      "LOWT",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "49d56c81942f51c1105d491e758d6ed44c0cc68cdab3ee8cac3c61508faf8dd7"
+  },
+  {
+    "id": "P00422",
+    "path": "records100/00000/00422_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "IRBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "6e934a0f42129160e55075101eafb21541418ec40b18fefc43267939a9314812"
+  },
+  {
+    "id": "P00423",
+    "path": "records100/00000/00423_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "ILBBB",
+      "LVH",
+      "ISC_"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "96c36ce8f6ac4f8d6a55ce24ee799b3713c8cd433d16b7cd6568807063ffbd74"
+  },
+  {
+    "id": "P00424",
+    "path": "records100/00000/00424_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "CRBBB",
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "aeca1ea5874c7535295d71d9bc823eb8ee048435c5add440822c24be98007c92"
+  },
+  {
+    "id": "P00425",
+    "path": "records100/00000/00425_lr",
+    "groups": [
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "IPMI",
+      "LVH",
+      "ISC_",
+      "PVC",
+      "QWAVE",
+      "LOWT",
+      "STD_",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "dc41371d0f56ef969748a4c96afea3553e74af6c55edaeb03b44d8e3f71caf09"
+  },
+  {
+    "id": "P00427",
+    "path": "records100/00000/00427_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "PAC",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "dfe6e937827805f98a99778d4df7159945cf6ffc11f671256ec77dcaa6718f3c"
+  },
+  {
+    "id": "P00428",
+    "path": "records100/00000/00428_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "CRBBB",
+      "LAFB",
+      "LPFB",
+      "AFIB"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8ca07b4128d28e16a12f14605555913f901969f731be6184e61e262027a8c0f5"
+  },
+  {
+    "id": "P00429",
+    "path": "records100/00000/00429_lr",
+    "groups": [
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "LVH",
+      "ISC_"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8152cc8dced5979f9e099b230d397ed830c6b1ab0ebb83b08b970b499a9901c6"
+  },
+  {
+    "id": "P00447",
+    "path": "records100/00000/00447_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c67fb16b3315c2e373294b8f2597e0a376c652c2637119ddbcd50d3312417798"
+  },
+  {
+    "id": "P00448",
+    "path": "records100/00000/00448_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "aa666a97ed7be1dfc56612b4f2c97330dc18463869bef74173b2b3995b5760f3"
+  },
+  {
+    "id": "P00450",
+    "path": "records100/00000/00450_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NST_",
+      "SR"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5ef906e0e6957805da8e34b1e5aaaae823cd7533bb36a0cad9da231796462569"
+  },
+  {
+    "id": "P00452",
+    "path": "records100/00000/00452_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "PVC",
+      "AFIB"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5b507df256e16c5272c637c2823f4a45893e25d464a11674f235737f771f7f91"
+  },
+  {
+    "id": "P00453",
+    "path": "records100/00000/00453_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9ce37ac4674cf9598a7fa33c6fb7e4fe91385ac4de4b1475ca54a8e37e401619"
+  },
+  {
+    "id": "P00455",
+    "path": "records100/00000/00455_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "ASMI",
+      "CRBBB",
+      "LAFB",
+      "ISCAL",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "1166591cfa0a74451ad0740ad2e8a1b87cc395fc7e9de2762787d7af572559f3"
+  },
+  {
+    "id": "P00465",
+    "path": "records100/00000/00465_lr",
+    "groups": [
+      "STTC"
+    ],
+    "tags": [
+      "NDT"
+    ],
+    "category": "STTC",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "e537974c17efd56f97add338ecda626fb71ad4d16d0b6c393ddfb7286a25b23c"
+  },
+  {
+    "id": "P00468",
+    "path": "records100/00000/00468_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "INJAL",
+      "IRBBB",
+      "INVT",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "dce17708ad703da1829309ea0ab4855aafa59847c154c7a58586e7ad5e22bb18"
+  },
+  {
+    "id": "P00477",
+    "path": "records100/00000/00477_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "CRBBB",
+      "LAFB"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "dc403539ebac4e49cea737352d56c625b82d4e23f0476d6f1392746ec69283a3"
+  },
+  {
+    "id": "P00478",
+    "path": "records100/00000/00478_lr",
+    "groups": [
+      "CD",
+      "NORM"
+    ],
+    "tags": [
+      "NORM",
+      "IRBBB",
+      "SARRH"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "7ee2833874f9927dd177231a5edb9036ee0b977fee2a90b8217a434f7e5f8490"
+  },
+  {
+    "id": "P00479",
+    "path": "records100/00000/00479_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "46094908e9b2693ab91ef36f9d04bc32ec303d863d2e681ece88cfc8f843e79a"
+  },
+  {
+    "id": "P00482",
+    "path": "records100/00000/00482_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "IMI",
+      "IRBBB",
+      "LAFB",
+      "NST_",
+      "AFIB"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3a0de836c21d907a74aee44a17c8ac185edd44cc999b197aeab6840ddb4c2f31"
+  },
+  {
+    "id": "P00483",
+    "path": "records100/00000/00483_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "IRBBB",
+      "INJAS"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "7528c3996d58e719328aa29e8f39bf3b3ec7c2e5bb5e524cb4f4b4126b8f498e"
+  },
+  {
+    "id": "P00489",
+    "path": "records100/00000/00489_lr",
+    "groups": [
+      "CD",
+      "HYP"
+    ],
+    "tags": [
+      "CLBBB",
+      "LAO/LAE",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d72bccd680ae4a7a39f3b6ef3fadba74368a8f7f1f9f2e606c1d0caa66cbcd71"
+  },
+  {
+    "id": "P00492",
+    "path": "records100/00000/00492_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "1c0406bd6924d198121ae7427374318412a7f0bc3bd6642e4836b96ce9000d48"
+  },
+  {
+    "id": "P00496",
+    "path": "records100/00000/00496_lr",
+    "groups": [
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "NDT",
+      "LOWT",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b480126c7617ff00568836fc7ac7f4a2de65cecc32937c260e32af9daa108874"
+  },
+  {
+    "id": "P00500",
+    "path": "records100/00000/00500_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "LVH",
+      "ISC_",
+      "IVCD",
+      "QWAVE",
+      "STD_",
+      "AFIB"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5697ab6fb0afa5be1b94852b1341808a1de833e6ca31ccca9df9c1c7f6c7b692"
+  },
+  {
+    "id": "P00507",
+    "path": "records100/00000/00507_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "AMI",
+      "LAFB",
+      "IRBBB"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "92ee15fff49d6eec415c2945cc1090b26f43920448da0884b0e081297bd78bd0"
+  },
+  {
+    "id": "P00508",
+    "path": "records100/00000/00508_lr",
+    "groups": [
+      "CD",
+      "STTC"
+    ],
+    "tags": [
+      "LAFB",
+      "ISCLA",
+      "ISCIN"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "6a3b23f47c7cf0a5036fddbe87c2ae726f0c380143259bcc548d60ecd206d474"
+  },
+  {
+    "id": "P00512",
+    "path": "records100/00000/00512_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "CRBBB",
+      "ASMI"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "de7dbfabc7fbdf7b77a8e87a044888b84efc58638166356b014fd0eb87ca2e76"
+  },
+  {
+    "id": "P00513",
+    "path": "records100/00000/00513_lr",
+    "groups": [
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "LVH",
+      "ISC_",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "ebafc313aacf8280a8cbd4f106b346128e8eee8e15465500e1808b4b42fbb604"
+  },
+  {
+    "id": "P00514",
+    "path": "records100/00000/00514_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ILMI",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3577113adc44a27eaaf88e5d7e917f72b876f7f89ded1b56b08e89616b9822af"
+  },
+  {
+    "id": "P00516",
+    "path": "records100/00000/00516_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "4c05c62eb2c1ce0cb68c20843b64d8ff177158bdf587c7ecf8135e70fb2fcd6c"
+  },
+  {
+    "id": "P00517",
+    "path": "records100/00000/00517_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "CLBBB"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5cfeb79d1b757b4e991e32fe67a0d749cfc4e2406fc426ea336f1987acdb75e8"
+  },
+  {
+    "id": "P00518",
+    "path": "records100/00000/00518_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "0c0091a187cff49160b1dd4066b29d7abe40722f3fd9e73cffdb2afe2e1728b1"
+  },
+  {
+    "id": "P00520",
+    "path": "records100/00000/00520_lr",
+    "groups": [
+      "CD"
+    ],
+    "tags": [
+      "LAFB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d013bac861307b2ac17d6fd7cf3a7450e0895402bb7e604c001cbf52b40244fe"
+  },
+  {
+    "id": "P00524",
+    "path": "records100/00000/00524_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "1AVB",
+      "LAO/LAE"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cbffcb542b6be6491dd191091e6c158cf0e46616e91f00bf5674dd1f5f006fbf"
+  },
+  {
+    "id": "P00526",
+    "path": "records100/00000/00526_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cb2d74bbc64a71b00b2a7519f4fbc80b30c08c76ef2907b7f1d0754ad70695c7"
+  },
+  {
+    "id": "P00527",
+    "path": "records100/00000/00527_lr",
+    "groups": [
+      "CD",
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "IVCD",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "6505d89380f67d94ece0080243e09bb73ad363961cda02cdb67e8d1720d348e7"
+  },
+  {
+    "id": "P00528",
+    "path": "records100/00000/00528_lr",
+    "groups": [
+      "CD",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ILMI",
+      "IRBBB",
+      "IVCD",
+      "ISCAL",
+      "ISCAS",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "dc1cdf8ee42df30f9433037baeab2f3423e7ad165e04a613029595a26109e4bf"
+  },
+  {
+    "id": "P00530",
+    "path": "records100/00000/00530_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "INJAL",
+      "LAFB",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "82da85ada2105b8fbeca44649565477a116b485fc82e72c2b3cc961d96614aad"
+  },
+  {
+    "id": "P00534",
+    "path": "records100/00000/00534_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ISC_",
+      "LVH"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "e4eaefd32ea08e4a0f7b58a2134bb1d28c6dbe0421efd5ffcc96db332dfae402"
+  },
+  {
+    "id": "P00536",
+    "path": "records100/00000/00536_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "LAFB",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "642019e9d015be78febdc35b6c2c86393df28dd9f488dfa1e29f4cbf40e7bddc"
+  },
+  {
+    "id": "P00537",
+    "path": "records100/00000/00537_lr",
+    "groups": [
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "e79ce07e6bf80490370d65cca76f7fe68f9d81eb2a8d87f8673e410187194674"
+  },
+  {
+    "id": "P00540",
+    "path": "records100/00000/00540_lr",
+    "groups": [
+      "HYP",
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "LVH",
+      "INJAS",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c883a87d21cc9eed276bb27d53cf38d494fb65c1e4a768076086a86f280a4f9b"
+  },
+  {
+    "id": "P00542",
+    "path": "records100/00000/00542_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "LVH",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9978d0adca97c1239a92c2784297e415af9c8f5886ee8d3697cc517a2ab81122"
+  },
+  {
+    "id": "P00544",
+    "path": "records100/00000/00544_lr",
+    "groups": [
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "LVH",
+      "ISC_"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "179f85e43889c7a98cfe8702e30a83dc670e4e4649086b01e53ecc9768b53796"
+  },
+  {
+    "id": "P00545",
+    "path": "records100/00000/00545_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "LVH",
+      "ISC_",
+      "CLBBB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "485a5be59e178b3d41caac6adc9b35b123485cd50e54b73592a39a1294550a7c"
+  },
+  {
+    "id": "P00546",
+    "path": "records100/00000/00546_lr",
+    "groups": [
+      "CD",
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "IVCD",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "ccd2301410c7f0a54a3690e8e7a00ad02d14655fe54157fc3308563abaaa42b4"
+  },
+  {
+    "id": "P00547",
+    "path": "records100/00000/00547_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "CRBBB",
+      "LPFB",
+      "ALMI",
+      "PVC",
+      "AFIB"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b8d76b14d11322c86edc4e14134efdff26c5c9ad660e76155eb694d2536098de"
+  },
+  {
+    "id": "P00551",
+    "path": "records100/00000/00551_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "LAFB",
+      "1AVB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "6c33ffe91ee33156594642c514caefb1d737aaf9234dc741cab108c30ca24de5"
+  },
+  {
+    "id": "P00555",
+    "path": "records100/00000/00555_lr",
+    "groups": [
+      "CD",
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "PVC",
+      "1AVB",
+      "SR"
+    ],
+    "category": "CD",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "92723c238f3a5c8724f91961d1dc95608ca0d7e3e19b64b23da25ba245ced15b"
+  },
+  {
+    "id": "P00563",
+    "path": "records100/00000/00563_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "ASMI",
+      "IVCD",
+      "1AVB",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9c33a01146c95f89cf974ae57bc9c716b336c48e0d46a2818605b98adcad2990"
+  },
+  {
+    "id": "P00564",
+    "path": "records100/00000/00564_lr",
+    "groups": [
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "ANEUR",
+      "ISCAL",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8a3f37b5b9a943078297bdf4b6a6a9e8c79e1a23f78ecbbfb8c0bb563162a353"
+  },
+  {
+    "id": "P00567",
+    "path": "records100/00000/00567_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "AFIB"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "928f35ab6cd6dc1ab3d221683224a533543943f64a25fee3727dd93354ff9480"
+  },
+  {
+    "id": "P00573",
+    "path": "records100/00000/00573_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "LAO/LAE",
+      "PVC",
+      "LOWT",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8660e9948323262a4f0e0d04824063c9225912630aa40ad486530c2077ed1048"
+  },
+  {
+    "id": "P00577",
+    "path": "records100/00000/00577_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "LAFB",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a120c45ba8e39a1ecbabb633dec7561a76cdafa9c1ab64a8cb7cc0adb8458531"
+  },
+  {
+    "id": "P00579",
+    "path": "records100/00000/00579_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "f11ac5f718f1fa95125809b8dcaf963854ef0a98a45f4db778019ebb976584ec"
+  },
+  {
+    "id": "P00581",
+    "path": "records100/00000/00581_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "IVCD",
+      "NST_",
+      "AFIB"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b3bb57ff94df22dc3a16cbea5e9f1886a82bf86d35ea1d0511cfa44d7f5de09f"
+  },
+  {
+    "id": "P00585",
+    "path": "records100/00000/00585_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a2b9d9151bcc5b8b71a4c4e72ceb9ec8416dc6585e810f9161a1be646ade6b79"
+  },
+  {
+    "id": "P00594",
+    "path": "records100/00000/00594_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "ILMI",
+      "AFIB"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9f4d78938543f26a4f9d44e2870bfc0ec53d8a286721d7afee6aef3a5d7c83d8"
+  },
+  {
+    "id": "P00599",
+    "path": "records100/00000/00599_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "LPR",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cedfe25836168bf18e3f2801eef685d5a080ba812751090129671e7963c5b9cf"
+  },
+  {
+    "id": "P00600",
+    "path": "records100/00000/00600_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "AMI",
+      "IVCD",
+      "QWAVE",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "cd79dd69dc40875fe07ec79feaa8835453a6d0389c53beb6de79b097c5490616"
+  },
+  {
+    "id": "P00601",
+    "path": "records100/00000/00601_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "NT_",
+      "QWAVE",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "30eba5dad1f6f8c95ec9803f4fb8260eb5bf73537785f5200424c1fa9515cc20"
+  },
+  {
+    "id": "P00607",
+    "path": "records100/00000/00607_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "LAFB",
+      "QWAVE",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9c95dbee202e4ebae1ba259afed02da007001154f92d78a02dc994b224c901b3"
+  },
+  {
+    "id": "P00608",
+    "path": "records100/00000/00608_lr",
+    "groups": [
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "NST_",
+      "STD_",
+      "AFIB"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "ddc9b8cfb96ba26375e390340fae8fd38692a88a4f6c4cfa52466713433a667b"
+  },
+  {
+    "id": "P00609",
+    "path": "records100/00000/00609_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "LOWT",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "0f34af5252670e5e8a80e6eefea464eb6743cde546c3bda09c480fc9dc2d9d58"
+  },
+  {
+    "id": "P00622",
+    "path": "records100/00000/00622_lr",
+    "groups": [
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ISC_",
+      "ASMI",
+      "STD_",
+      "STACH"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "bf855d9b82ab0782c788c5d87c620565756076daeafeab45ab83933676a84333"
+  },
+  {
+    "id": "P00623",
+    "path": "records100/00000/00623_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ALMI",
+      "ASMI"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5a34ab1b8151f0b96009b1db40e6a15a6da2dfc1cddeb9df6ce63327b5f70a63"
+  },
+  {
+    "id": "P00626",
+    "path": "records100/00000/00626_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ISCIL",
+      "IRBBB",
+      "RAO/RAE",
+      "NST_",
+      "STACH"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "e744aff2b266757997a1836f0511b505aae3e0e7cbd9e478bee255ab338373bc"
+  },
+  {
+    "id": "P00627",
+    "path": "records100/00000/00627_lr",
+    "groups": [
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "NDT",
+      "QWAVE",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "ac6ed857bbae84f4f3a4e5bd93dbfdd4a7ff52422ead256a0d5118838cbd7062"
+  },
+  {
+    "id": "P00640",
+    "path": "records100/00000/00640_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "LVH",
+      "SEHYP",
+      "QWAVE",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "64243f3ee09113929c7c12400b25ef353891968956ea633828f6121c64561cb6"
+  },
+  {
+    "id": "P00646",
+    "path": "records100/00000/00646_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "IMI",
+      "LAFB",
+      "PAC",
+      "NT_",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5f41b25e3e7f2069d55e710ebce52dd54cfec955dfd2dd5dd37a287b5161e898"
+  },
+  {
+    "id": "P00651",
+    "path": "records100/00000/00651_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "LMI",
+      "LPFB",
+      "QWAVE",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "84c7561aa5d63c40963bfa7fc79b54294778f437db2eb37150037eefe9a240e1"
+  },
+  {
+    "id": "P00652",
+    "path": "records100/00000/00652_lr",
+    "groups": [
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "LAO/LAE",
+      "STD_",
+      "STACH"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "19197ceb125a27bad1f9c263be085615c3706528cbdd3bd2016ac7a9637ead73"
+  },
+  {
+    "id": "P00661",
+    "path": "records100/00000/00661_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "QWAVE",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "7322fba32d85030c48c6f0262954bbb79ce210f86150820ba9f55f6b5f971e53"
+  },
+  {
+    "id": "P00691",
+    "path": "records100/00000/00691_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "IMI",
+      "QWAVE",
+      "AFIB"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d7508bbe891ed47b571e6b583e0f81b5bc886fbcb2a7da61f1dbf093cdf44d11"
+  },
+  {
+    "id": "P00704",
+    "path": "records100/00000/00704_lr",
+    "groups": [
+      "CD",
+      "HYP"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "IVCD",
+      "PAC",
+      "NST_",
+      "HVOLT",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3834155cec60d60fe10d16fbc922aa0ecb78ed657b08eaadf054374b8ae58656"
+  },
+  {
+    "id": "P00705",
+    "path": "records100/00000/00705_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "LAFB",
+      "INJAS",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a8838f0a4b9946900e6fb8ffc54652ad1d215fc359130bf5a432e61c59a4e4b2"
+  },
+  {
+    "id": "P00706",
+    "path": "records100/00000/00706_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "IMI",
+      "AFLT"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "120dfa9d5ca3d0f680b1e80597e0df31d14c61e504fe7ad91b291390df33a898"
+  },
+  {
+    "id": "P00711",
+    "path": "records100/00000/00711_lr",
+    "groups": [
+      "CD",
+      "HYP"
+    ],
+    "tags": [
+      "CLBBB",
+      "LAO/LAE",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "7e8130874cbda95db0d750ec4b6f4851bec023bad32f91f3f24df540592a126a"
+  },
+  {
+    "id": "P00713",
+    "path": "records100/00000/00713_lr",
+    "groups": [
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "LAO/LAE",
+      "PVC",
+      "LPR",
+      "STD_",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a3671663ff37412154571aac0114e6d61726119569081b7460fd758fc77b46ed"
+  },
+  {
+    "id": "P00714",
+    "path": "records100/00000/00714_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "IVCD",
+      "INVT",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "772cf94d07ae30b1d4cf5d2fabf85d31bc7912840d02c487da11ba008f3ab1c2"
+  },
+  {
+    "id": "P00722",
+    "path": "records100/00000/00722_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "STD_",
+      "AFIB"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "91dc4a9c6285e691406491cee9cf1d05e04a865dd7c9eda6f07958063d10060f"
+  },
+  {
+    "id": "P00723",
+    "path": "records100/00000/00723_lr",
+    "groups": [
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "ISCIN",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a39ff8abe4fde83e1dcb4e898c7674c9229883b68ac20dd2307ce3ec469f8f22"
+  },
+  {
+    "id": "P00728",
+    "path": "records100/00000/00728_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "IMI",
+      "1AVB",
+      "NT_",
+      "LPR",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "4f87c1a168840bf0708f79e405b46bab321d63703239d6872c1304870581b6be"
+  },
+  {
+    "id": "P00738",
+    "path": "records100/00000/00738_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "AMI",
+      "LVH",
+      "ISC_",
+      "IVCD",
+      "PVC",
+      "NST_",
+      "STACH",
+      "BIGU"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "72bf32940fe31f88b2e201725a7d53bf04c5c74074f8200eb3df47b9abe60c95"
+  },
+  {
+    "id": "P00760",
+    "path": "records100/00000/00760_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "IRBBB",
+      "QWAVE",
+      "LOWT",
+      "STD_",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "47f339d80b4cc0f4784bdd82a096ae8ed65e0305680852062e2e796c19aee8e3"
+  },
+  {
+    "id": "P00765",
+    "path": "records100/00000/00765_lr",
+    "groups": [
+      "MI"
+    ],
+    "tags": [
+      "IMI",
+      "INJAS",
+      "INVT",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "6a0e7a9c284282f77000bc638ecd52c16b2aaa8cfb126b0585e26332e4cb8409"
+  },
+  {
+    "id": "P00767",
+    "path": "records100/00000/00767_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "VCLVH",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "deaf4c3d7983f76fa3dad9f5b3f2f213af1b252f3661bac40fe1ba8005399d1a"
+  },
+  {
+    "id": "P00800",
+    "path": "records100/00000/00800_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "ALMI",
+      "1AVB"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "ab84050ec70bf27a2cee62cc1d8f3973faa2d571f802496522460ad1f7497edb"
+  },
+  {
+    "id": "P00826",
+    "path": "records100/00000/00826_lr",
+    "groups": [
+      "CD",
+      "MI"
+    ],
+    "tags": [
+      "IPLMI",
+      "IVCD",
+      "CRBBB",
+      "LAFB",
+      "PAC",
+      "QWAVE",
+      "SR"
+    ],
+    "category": "MI",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "fef890f594ce6e63016efd0fe4e37cadcc47f13c4963083a023e4e4cfe6b8e0a"
+  },
+  {
+    "id": "P00828",
+    "path": "records100/00000/00828_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ISC_",
+      "LVH",
+      "AFIB"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b664eebf881fe0c145b8fe573cde72606779674b7870e0f0b33acc6b05eb3146"
+  },
+  {
+    "id": "P00842",
+    "path": "records100/00000/00842_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ISC_",
+      "LVH",
+      "IVCD",
+      "NST_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9c00da36747b1cbc3e02b31eddf173ba6b73d0cf7b2ab6455d47d3ba7af432f4"
+  },
+  {
+    "id": "P00855",
+    "path": "records100/00000/00855_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "SEHYP",
+      "STACH"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b67e15afe58887bddf7685993e903d7274d1dd1a4ab207cce5d6c8b5e474feb0"
+  },
+  {
+    "id": "P00857",
+    "path": "records100/00000/00857_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "NST_",
+      "RAO/RAE",
+      "STD_",
+      "STACH"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "32ad41b6dd02456cf5c3ec7740e980b7e4459448ac4da04b1f72e46228b49d15"
+  },
+  {
+    "id": "P00873",
+    "path": "records100/00000/00873_lr",
+    "groups": [
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "NDT",
+      "LPR",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b4d5d575ab38374af99dccc1722dbfeef52e387ca67f02aea0aed8c90043eeda"
+  },
+  {
+    "id": "P00880",
+    "path": "records100/00000/00880_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "NDT",
+      "IRBBB",
+      "LVH",
+      "LOWT",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b1fe7d9b223929d50f03d3f0745542631f212110f8f61d0f204cfd7c5c758142"
+  },
+  {
+    "id": "P00930",
+    "path": "records100/00000/00930_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "EL",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "50b25c523cc77777ef6174d4cdd88d86b84d37d20a9bb235798e5115be260f68"
+  },
+  {
+    "id": "P00942",
+    "path": "records100/00000/00942_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "NST_",
+      "AFIB"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "dc3b0b4bf73195f3f4d20486c5ed5b2ea92226771601ce789dd3bd4981f0640e"
+  },
+  {
+    "id": "P00943",
+    "path": "records100/00000/00943_lr",
+    "groups": [
+      "HYP",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "LAO/LAE",
+      "RAO/RAE",
+      "STACH"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "be8e794a2a4f62ff048280ad9ef00e1f70c30d4c9aad11011290c37b5003dbff"
+  },
+  {
+    "id": "P00953",
+    "path": "records100/00000/00953_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ISC_",
+      "LVH",
+      "NST_",
+      "VCLVH",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a96d009a2e047eb7032c3533eec3474084914bad3930d1a2a22af0495adc589f"
+  },
+  {
+    "id": "P00964",
+    "path": "records100/00000/00964_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "ILBBB",
+      "LVH",
+      "ISC_",
+      "PAC",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "7595983691f81af81f455ef30dd63bc0926945d6c9aa0cd593ff9b649809c1c4"
+  },
+  {
+    "id": "P00978",
+    "path": "records100/00000/00978_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "LVH",
+      "ISC_",
+      "PAC",
+      "QWAVE",
+      "LOWT",
+      "STACH"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "505f42d36c26a4082e568d6161d24d81c228de817c31e986ee23c1ac97e93876"
+  },
+  {
+    "id": "P00998",
+    "path": "records100/00000/00998_lr",
+    "groups": [
+      "CD",
+      "HYP"
+    ],
+    "tags": [
+      "LAFB",
+      "LAO/LAE",
+      "1AVB",
+      "PVC",
+      "LPR",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c01147683f85d6e9278eefbff58bc2e4c6e80a9a0652b7df6c08ce41d5b687c8"
+  },
+  {
+    "id": "P01006",
+    "path": "records100/01000/01006_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "ANEUR",
+      "LVH",
+      "ISC_",
+      "IVCD",
+      "INVT",
+      "STD_"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8055a8e02994cd9c4f620cbe3475843d0083d71988b0edccd93878189b1c57e2"
+  },
+  {
+    "id": "P01013",
+    "path": "records100/01000/01013_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "LOWT",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "bdc29129581732ec50ef56562a3fde1a5168e40fe91e670176135a2bb3472fd1"
+  },
+  {
+    "id": "P01025",
+    "path": "records100/01000/01025_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "IVCD",
+      "QWAVE",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "38a1a809ec276ad5b7a04e079e063e92bfbd1558868083f0ab20734b3aba281f"
+  },
+  {
+    "id": "P01036",
+    "path": "records100/01000/01036_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ISC_",
+      "LVH",
+      "PVC",
+      "PAC",
+      "VCLVH",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "148b71c27525d198825ada9a546c8a7d6bdbc8c775eebe0251d7f6c5934426a4"
+  },
+  {
+    "id": "P01038",
+    "path": "records100/01000/01038_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LAFB",
+      "LVH",
+      "ISC_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "f5ef3ee14e13adb6c34979aee97a3f9344d24ffbcf5b28c4b11e250d5e009ee6"
+  },
+  {
+    "id": "P01048",
+    "path": "records100/01000/01048_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "d1cd1ca8509b622fa7317015c27ca1914d1d34e4043d465537b890a81f22836c"
+  },
+  {
+    "id": "P01052",
+    "path": "records100/01000/01052_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "INVT",
+      "STD_",
+      "AFIB"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "1e40b58838f460f2bbcae8f0886af3dd448dab013049926517a4e0475cf36f1e"
+  },
+  {
+    "id": "P01087",
+    "path": "records100/01000/01087_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "PVC",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "46a74b5cbf2d7e8a16463204e9bb4998178a6a71cc011263a2d31296961c1434"
+  },
+  {
+    "id": "P01126",
+    "path": "records100/01000/01126_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "NST_",
+      "DIG",
+      "STD_",
+      "AFIB"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5483cd1002bd97bb12e7ded31df4d7caeb2c85952a6c91e9aee0b65d47d02b81"
+  },
+  {
+    "id": "P01189",
+    "path": "records100/01000/01189_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "LAFB",
+      "IVCD",
+      "LAO/LAE",
+      "1AVB",
+      "NST_",
+      "LPR",
+      "PVC",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b66fd39535c963d3d66ef6a41fe245644ccd548c206a15fbf70a6f194bec9d7c"
+  },
+  {
+    "id": "P01198",
+    "path": "records100/01000/01198_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "LVH",
+      "VCLVH",
+      "QWAVE",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "9ac280269dd2d348fdd49cc237406e08be319b5a0501712a942ff6b5d36a95cd"
+  },
+  {
+    "id": "P01202",
+    "path": "records100/01000/01202_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ISC_",
+      "LVH",
+      "1AVB",
+      "LPR",
+      "VCLVH",
+      "LOWT",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "a30002fb98382645cd06833c471a353dfbffb668621d47b9dad98f3938000626"
+  },
+  {
+    "id": "P01211",
+    "path": "records100/01000/01211_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "LVH",
+      "VCLVH",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "974c875292ab4279ba96140f2126b0eaf356fd10143440958e4388a8359e2621"
+  },
+  {
+    "id": "P01224",
+    "path": "records100/01000/01224_lr",
+    "groups": [
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "IMI",
+      "LVH",
+      "ISC_",
+      "QWAVE",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "ec3ba9666733e6c6f30571ebdd27fd4258cbdbc1254be85e62becee7da30d7ac"
+  },
+  {
+    "id": "P01225",
+    "path": "records100/01000/01225_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ISC_",
+      "LVH",
+      "VCLVH",
+      "INVT",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b184199177db4df45c74ea3e66ac40fac380b9e9180d2ae0d50f0cfc4b0c9195"
+  },
+  {
+    "id": "P01228",
+    "path": "records100/01000/01228_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "RAO/RAE",
+      "PRC(S)",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "de8a68f9a10a1290e8bc3b3c345b6125f251b9d8932da0d0686f34a9b7786f69"
+  },
+  {
+    "id": "P01320",
+    "path": "records100/01000/01320_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "IMI",
+      "LVH",
+      "ISC_",
+      "VCLVH",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "231db4f9f8738a8d6a444664033dc86d1f40b05b5c0e18e5bf29dc6e06669bdf"
+  },
+  {
+    "id": "P01325",
+    "path": "records100/01000/01325_lr",
+    "groups": [
+      "HYP",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "PVC",
+      "PAC",
+      "LOWT",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "2275bc5e9e20b4146527db89acdddcb76e03a770ceff3cc740bf773607ee7deb"
+  },
+  {
+    "id": "P01328",
+    "path": "records100/01000/01328_lr",
+    "groups": [
+      "CD",
+      "HYP"
+    ],
+    "tags": [
+      "CRBBB",
+      "LAO/LAE",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "5ddf57530bff81baf17effaacb2d285b326eeef09d7dc80d31416aeeedc9c382"
+  },
+  {
+    "id": "P01342",
+    "path": "records100/01000/01342_lr",
+    "groups": [
+      "HYP",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "LPR",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "18728bcd001ce3efffa42013c6bd8c7f2448a90b6eb60c89aefae99fce109e8c"
+  },
+  {
+    "id": "P01370",
+    "path": "records100/01000/01370_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "LVH",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "ed809befcd22d9aa5efc30c178199b25734e685fb4519e5074e9f863c334f840"
+  },
+  {
+    "id": "P01385",
+    "path": "records100/01000/01385_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "LVH",
+      "VCLVH",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "ee3b868f8cb679a1a6aa90a0263caafff5ba9799d6267b5190fe60987b70546a"
+  },
+  {
+    "id": "P01403",
+    "path": "records100/01000/01403_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "LAFB",
+      "VCLVH",
+      "INVT",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "3de05f7c87ba7b0f8948c52e16a2b71f3fb1f1248123265a2c457ee1af788647"
+  },
+  {
+    "id": "P01426",
+    "path": "records100/01000/01426_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISCIN",
+      "PVC"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "e2db8ee80d74413930b594b5f19b6953c07af58621f91bf0716e6daffbe799ff"
+  },
+  {
+    "id": "P01439",
+    "path": "records100/01000/01439_lr",
+    "groups": [
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "PVC",
+      "AFIB"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "2c58345cda18a680d1fa642c62aca471983f6dafe49a71be4549c2d7b89affad"
+  },
+  {
+    "id": "P01443",
+    "path": "records100/01000/01443_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "LAFB",
+      "PVC"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "73a603f47b64ad93ee900d157903547550f1adc43d5da7d48ec7b2240a2983ab"
+  },
+  {
+    "id": "P01451",
+    "path": "records100/01000/01451_lr",
+    "groups": [
+      "HYP"
+    ],
+    "tags": [
+      "LVH",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "0f1a64b3e2274389c5e5d286036dbbef109e05fc228acb8a1ae3f48bcaa1d266"
+  },
+  {
+    "id": "P01464",
+    "path": "records100/01000/01464_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "MI",
+      "STTC"
+    ],
+    "tags": [
+      "ASMI",
+      "LVH",
+      "ISC_",
+      "LAFB",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "ab4de434542c39711de945dd575721cfa91850193844fb306a17fa8df60943b6"
+  },
+  {
+    "id": "P01469",
+    "path": "records100/01000/01469_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "1AVB",
+      "LPR",
+      "INVT",
+      "STD_",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "b986ce109b329722fb648dd3eb476195b2c973ba0a1ad2e31688f2d8dc5052bb"
+  },
+  {
+    "id": "P01471",
+    "path": "records100/01000/01471_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "MI"
+    ],
+    "tags": [
+      "ILMI",
+      "IVCD",
+      "LAO/LAE",
+      "SARRH"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "8d1ba2be8c874a39c521534ad96a03a54ce8a96a9ba418cf3eae6f675ca10f18"
+  },
+  {
+    "id": "P01486",
+    "path": "records100/01000/01486_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "AFIB"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "2b2712c72b4cd7aa6afe564eed8c2fddfb1fd880ee56c7a4d4d6bfb2d5d632b5"
+  },
+  {
+    "id": "P01492",
+    "path": "records100/01000/01492_lr",
+    "groups": [
+      "CD",
+      "HYP",
+      "MI"
+    ],
+    "tags": [
+      "ASMI",
+      "ILMI",
+      "CRBBB",
+      "LAO/LAE",
+      "SR"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "c299f21391781dfd6efa511877ac172324c45c23c384939f9b3f2b272d1de820"
+  },
+  {
+    "id": "P01524",
+    "path": "records100/01000/01524_lr",
+    "groups": [
+      "HYP",
+      "STTC"
+    ],
+    "tags": [
+      "LVH",
+      "ISC_",
+      "DIG",
+      "LOWT",
+      "STD_",
+      "AFIB"
+    ],
+    "category": "HYP",
+    "names": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "sha256": "1c160001ef28dff8e4a9529944faf2931226dc6bd4e5266475f641ee235abd76"
+  }
+]

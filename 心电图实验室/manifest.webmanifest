@@ -1,0 +1,22 @@
+{
+  "name": "PulseLab 心电图实验室",
+  "short_name": "PulseLab",
+  "lang": "zh-CN",
+  "start_url": "./index.html#learn",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#f5f7fb",
+  "categories": [
+    "education",
+    "medical"
+  ],
+  "icons": [
+    {
+      "src": "src/pulse.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

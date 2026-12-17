@@ -1,0 +1,1522 @@
+{
+  "files": [
+    {
+      "file": "原始记录/mitdb/103.hea",
+      "bytes": 142,
+      "sha256": "3da9706fc27cc5d627a31b04b74b908ac0b6e061843a87cbd57801e5ea0fed7b",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/103.hea"
+    },
+    {
+      "file": "原始记录/mitdb/103.atr",
+      "bytes": 4196,
+      "sha256": "392ce37fbc7e89b3f14998e197a844f23cce6a3db6edaa71b4b49bf3ca5b6596",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/103.atr"
+    },
+    {
+      "file": "原始记录/mitdb/103.dat",
+      "bytes": 1950000,
+      "sha256": "f7994f0bd196730779998b4bddf26cb47f396599fb370a08b5cb29a3ac4d555d",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/103.dat"
+    },
+    {
+      "file": "扩展片段/103-start-波形.csv",
+      "bytes": 352299,
+      "sha256": "d61be5a2c6a1c602d6c1c7775eee141f88744bf60b0719be490e32ff8435e9d2",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/103-start-参考.csv",
+      "bytes": 729,
+      "sha256": "e16e9153c8b708739c35253080065c905a65edc56592a4ab39de74b084a4eced",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/103-focus-波形.csv",
+      "bytes": 350074,
+      "sha256": "1503542256375d46cd327d66e55b3bef0765435f76b7199e015019a2b04b8770",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/103-focus-参考.csv",
+      "bytes": 764,
+      "sha256": "df099c15e39ae97d64083738691635255b1192d07e9e7b1917e1965691b67042",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/103-middle-波形.csv",
+      "bytes": 349899,
+      "sha256": "61fdd010f1c2ffcd7c68b807016cea3d5c78cef05aeaad5f48169db6bf2b2078",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/103-middle-参考.csv",
+      "bytes": 743,
+      "sha256": "7c37724624252a23a20db9cc00ce3f9225647b6291474044cbecd74d6a2caa75",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/103-late-波形.csv",
+      "bytes": 350252,
+      "sha256": "781789d2051c96f1d9d5b7f88209ba8d2b7656593845757dc4501d2020295163",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/103-late-参考.csv",
+      "bytes": 712,
+      "sha256": "b869b7d472b99cd4651ee599a68fbfb19b12f6398f117dfeb00aca45d0c0ecfc",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/106.hea",
+      "bytes": 158,
+      "sha256": "ad5ed3ee5603926a07a09f0d0c9e2a7ff10a705dbafcde3d185317730a8839ab",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/106.hea"
+    },
+    {
+      "file": "原始记录/mitdb/106.atr",
+      "bytes": 5476,
+      "sha256": "585347e6d1bd3ad89cdb52cb80945878a5e51026d81f871a376bb6e13936f7fa",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/106.atr"
+    },
+    {
+      "file": "原始记录/mitdb/106.dat",
+      "bytes": 1950000,
+      "sha256": "c017bc18b95b1f970bca143a044ee5d54168648b541e47aa656f2737a59c1202",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/106.dat"
+    },
+    {
+      "file": "扩展片段/106-start-波形.csv",
+      "bytes": 348449,
+      "sha256": "b2b4b09368060c0089bd7644364729311b0f7da5d5265655dbee8eaacafcf850",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/106-start-参考.csv",
+      "bytes": 714,
+      "sha256": "2c310e1628dcace7f70bcc3ede257d27c939c3be5f5bc13563f899b7cb535fc3",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/106-focus-波形.csv",
+      "bytes": 346941,
+      "sha256": "bbf65234c4bf0c651371d13a155fd1651d2798e6f66c4ead4c038f61a283b000",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/106-focus-参考.csv",
+      "bytes": 795,
+      "sha256": "d6dfd8727ebf0762a9d4b0a8c53237ca124d0ad783d7d2333e191a5802ad9d63",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/106-middle-波形.csv",
+      "bytes": 351179,
+      "sha256": "9acac6b6304364470f872679a8ca9b0eb7ea1936b337a9ed6628d5f684338343",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/106-middle-参考.csv",
+      "bytes": 775,
+      "sha256": "5f4bbb7f54197c0f5c358f9affe616ea72296c46ad22acea985c0576a0320c8a",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/106-late-波形.csv",
+      "bytes": 349333,
+      "sha256": "95913174ca11f9db8c7d22d3f34805a62463d65231af7e747cf98758b31c50a2",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/106-late-参考.csv",
+      "bytes": 728,
+      "sha256": "8e8882737533fca5b994b4d357d0b9da747136e8efe04d551c930b24a48b1a4a",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/108.hea",
+      "bytes": 311,
+      "sha256": "1c461d963db1883589a975daa80b4104eee6cabb2f5cfec3e0d63b78e7a6a405",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/108.hea"
+    },
+    {
+      "file": "原始记录/mitdb/108.atr",
+      "bytes": 3742,
+      "sha256": "ea227008ac3bc4ada87807117909e77ae0643d5a8bc09f32b9096a35f140cbf3",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/108.atr"
+    },
+    {
+      "file": "原始记录/mitdb/108.dat",
+      "bytes": 1950000,
+      "sha256": "229a4ef62679dc5c6ea781bfbaec2bd784151fc9f9517f4cdecd533a9431eb20",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/108.dat"
+    },
+    {
+      "file": "扩展片段/108-start-波形.csv",
+      "bytes": 348919,
+      "sha256": "7b2571388b4e82dd6d4dd5d1a49227098e0c2acc2ee8029f9c8b79ae9ea356cc",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/108-start-参考.csv",
+      "bytes": 642,
+      "sha256": "df00a56ddac7f83a995248bd4a680abd1b4fadeb495bf741de9402e0628df328",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/108-focus-波形.csv",
+      "bytes": 349818,
+      "sha256": "fedaa6d76385f572bfb72d12640b463138050182274d81cfc861b889a51373c3",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/108-focus-参考.csv",
+      "bytes": 611,
+      "sha256": "3234c22a30dcfcdc59e0cb167f9edb7ea7e637ad31623482e07fd72588561851",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/108-middle-波形.csv",
+      "bytes": 348275,
+      "sha256": "33281ec28cdce1fce555824f850b1b28e3851680b2934846391b43571d622d83",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/108-middle-参考.csv",
+      "bytes": 609,
+      "sha256": "606886bf33fbc57ff58b8b067c070f840dd290d519659bd8b50c728f70cf751c",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/108-late-波形.csv",
+      "bytes": 347461,
+      "sha256": "9ca36b8b2996d86e30377cf4f59aa82069604665909e4d5b8abe6e94e276950f",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/108-late-参考.csv",
+      "bytes": 713,
+      "sha256": "441d45216d44a979984ada18f27adf70a1ce04a4fc565189eaaf7ab5b72f0577",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/109.hea",
+      "bytes": 195,
+      "sha256": "3b21402a9a096acb6a2199b25681e40b0dd201494cb023ded514cd9726bb7fad",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/109.hea"
+    },
+    {
+      "file": "原始记录/mitdb/109.atr",
+      "bytes": 5080,
+      "sha256": "2eef456587bab17263a126063321c040affa29bc4ccfdf2a2bc7fe50709fa1b8",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/109.atr"
+    },
+    {
+      "file": "原始记录/mitdb/109.dat",
+      "bytes": 1950000,
+      "sha256": "267afd6ced7a1fd5a8bcd21fcc2b83287e37e3ef57f32e8a0fe39a6e021951cd",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/109.dat"
+    },
+    {
+      "file": "扩展片段/109-start-波形.csv",
+      "bytes": 348244,
+      "sha256": "b5bf6d7285a6926ed96efbe7c358a75ba8204b1f0ab6268fe714ad4b102c9e29",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/109-start-参考.csv",
+      "bytes": 981,
+      "sha256": "fbc22c71560bb3931178ea33921f75687e184d168e60fe576162b01546167617",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/109-focus-波形.csv",
+      "bytes": 347202,
+      "sha256": "8021690de1102cdd7c58cdd3ebb9a31a5f35e536294171de088bb36946d42490",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/109-focus-参考.csv",
+      "bytes": 879,
+      "sha256": "b795140a10c757f8ed4d5de4a182375425814f8d0d907a13c383576d05c925d8",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/109-middle-波形.csv",
+      "bytes": 346957,
+      "sha256": "25b6f00cd20044117d0f3007b365fed7c2c8445730d2d90516f6391ce27dd64d",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/109-middle-参考.csv",
+      "bytes": 898,
+      "sha256": "6f99511bf0ea7b9b4bf737edd9b6bf3c2218d0b5f0b713cc51bae8dac0c5bda3",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/109-late-波形.csv",
+      "bytes": 346387,
+      "sha256": "6efb334d4a7828db2f768263445be4a77b43c1f082aad37e8ca1df684ef47790",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/109-late-参考.csv",
+      "bytes": 846,
+      "sha256": "54b3c8e19b990e92d3d376a9ef0eb087ff6fbaf2729f4431a3b25784b39cbb37",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/111.hea",
+      "bytes": 285,
+      "sha256": "9e635a715d6cc44a716a7a73c6dd365bd94099f94e63accb2a65c5b25b4b69b5",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/111.hea"
+    },
+    {
+      "file": "原始记录/mitdb/111.atr",
+      "bytes": 4284,
+      "sha256": "372ed78bb0bbe7d5d9dc7e676c03d72530729775b5cfa94501485329fc47b8cb",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/111.atr"
+    },
+    {
+      "file": "原始记录/mitdb/111.dat",
+      "bytes": 1950000,
+      "sha256": "8372d98ae59fbfd023502a9d0fc03fb5383083da92584b964484e18593e08485",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/111.dat"
+    },
+    {
+      "file": "扩展片段/111-start-波形.csv",
+      "bytes": 346085,
+      "sha256": "35bb8eb322632f975cbb4d219af35a3b26793397c04a973ff13fb6c510363cfe",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/111-start-参考.csv",
+      "bytes": 746,
+      "sha256": "a6ee5f658d89556a1cad422363b8feaa3c1de73b1411c63602dd49db2cd09f29",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/111-focus-波形.csv",
+      "bytes": 346425,
+      "sha256": "62c515c94ed1e985c2332ff7e21bc1c89a04d67edf9f343142abb1ff886cc53c",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/111-focus-参考.csv",
+      "bytes": 761,
+      "sha256": "a7eeb5eae73b7f16afe0d3cae47a65f12a4de57bf802c6393ce72c496c1ab9e3",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/111-middle-波形.csv",
+      "bytes": 347734,
+      "sha256": "8d1e0be13be7a2cfdb981f856f5f928c3503a0344a3f3be36707dc21dfaea854",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/111-middle-参考.csv",
+      "bytes": 745,
+      "sha256": "42dbe2b81cefe558b30dce4008cf4209d9b92997d04ac837d906f276d24d40df",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/111-late-波形.csv",
+      "bytes": 346204,
+      "sha256": "328489647c37cf53ebe66b365f9c524b11d9b40ba020dd40aff1fe9165452deb",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/111-late-参考.csv",
+      "bytes": 763,
+      "sha256": "25c6bff7f13f15603f2ccefac980276e61cc5d4a2f9d020d5b0f5a400a47c670",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/112.hea",
+      "bytes": 198,
+      "sha256": "a78dc4b0907b3db806395cff76b3a2e9a70e889b9dc3702c7de55aa8b41abd7d",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/112.hea"
+    },
+    {
+      "file": "原始记录/mitdb/112.atr",
+      "bytes": 5118,
+      "sha256": "69cf7ee24d65a5430162ae9b6452be9d4855c2af47f91976b7f02038ea115002",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/112.atr"
+    },
+    {
+      "file": "原始记录/mitdb/112.dat",
+      "bytes": 1950000,
+      "sha256": "3c7af9758687314255b5d946a58d9509d53ecf2a300230684fa8ecf00b774bdb",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/112.dat"
+    },
+    {
+      "file": "扩展片段/112-start-波形.csv",
+      "bytes": 359267,
+      "sha256": "c7a43e313e9f9415df50b7cf0002855373828e25f2dd581792166fa4d8aeeeb0",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/112-start-参考.csv",
+      "bytes": 897,
+      "sha256": "30b3a8431d8586ef26a43d30e96431fc18e4a8f4bf5e3a7ab74310cfa19520c1",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/112-focus-波形.csv",
+      "bytes": 358898,
+      "sha256": "53d22051234d38283c9fa66f687460acea34044d38cb0bef668df2ba5fc86474",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/112-focus-参考.csv",
+      "bytes": 895,
+      "sha256": "be48b2eee2f4b0b46d5421e1f02b16f667ef0c032d3d1adee06d0e5aaf8032f6",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/112-middle-波形.csv",
+      "bytes": 359251,
+      "sha256": "cc47adeeff4dd368f7097205327316da53bdcd648c7b83db61c33ad8e84f13ae",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/112-middle-参考.csv",
+      "bytes": 880,
+      "sha256": "ab63c0da9fd1a71e5b333664857278f4328d38e41f1ad190dfac2625f39f65b1",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/112-late-波形.csv",
+      "bytes": 359267,
+      "sha256": "fc2dd607dec019b0819a83e76a069f254d978b37e3d825cfa0b2229fc611faba",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/112-late-参考.csv",
+      "bytes": 881,
+      "sha256": "29df092901716a387ee73c47ba61c1db8287f3621c4fff97e326fba7a5223573",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/113.hea",
+      "bytes": 235,
+      "sha256": "848ed5243adaf3b53c72b36b1a5a8b5b8cf585a1d78a02e7b25c1d38818d4343",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/113.hea"
+    },
+    {
+      "file": "原始记录/mitdb/113.atr",
+      "bytes": 3600,
+      "sha256": "39527d597a246410d2c16f062600c73271a73a7503d49cafd1d17508af4cd432",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/113.atr"
+    },
+    {
+      "file": "原始记录/mitdb/113.dat",
+      "bytes": 1950000,
+      "sha256": "f5509b71dabaaa11c53f687ee17aab0071bce3d471e2ab77c71a6434f5b7aacf",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/113.dat"
+    },
+    {
+      "file": "扩展片段/113-start-波形.csv",
+      "bytes": 349324,
+      "sha256": "5f81b147d7d1f4986f70d9504d3093b658c30c5677f61fc153508c9ef263cc3a",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/113-start-参考.csv",
+      "bytes": 628,
+      "sha256": "44c3c60a061533bc2141ff5fd5b5fe8901ce04ca7b5f604917ff1bd8b3eea432",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/113-focus-波形.csv",
+      "bytes": 346774,
+      "sha256": "6fd9e2cc3b4f141257de6f921edbdef28d423569887eed68fe46448c6c851f63",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/113-focus-参考.csv",
+      "bytes": 644,
+      "sha256": "80775a846142ff48620c4bdea6b48a3524ecc977130be9a2e6fc0243612783d6",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/113-middle-波形.csv",
+      "bytes": 345751,
+      "sha256": "a9261c9aad02b0629bed2d6bd80aa7a9dfe0ff503d9d75d09a58d8fec6cf3472",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/113-middle-参考.csv",
+      "bytes": 643,
+      "sha256": "4a6305fda7f03678ef4a0a999a5812a3b05509dadf14033b370b6b11abe26792",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/113-late-波形.csv",
+      "bytes": 347173,
+      "sha256": "86bc8be87083a98de806c23a26eb0455e1d25455f7e76faff484c9aed8860651",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/113-late-参考.csv",
+      "bytes": 680,
+      "sha256": "2e34f2e169eb71a654d7f9fb358f6517532ef9de4526f98a20695df709766d4a",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/114.hea",
+      "bytes": 160,
+      "sha256": "830ba89cebf60945db0c78332e3cc6c64acbe218f6f16594660d4f17423ee889",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/114.hea"
+    },
+    {
+      "file": "原始记录/mitdb/114.atr",
+      "bytes": 3878,
+      "sha256": "5280acb082b654d64944137987a00fbc2105b3a3fcdda75d0bf11d4644e40d9f",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/114.atr"
+    },
+    {
+      "file": "原始记录/mitdb/114.dat",
+      "bytes": 1950000,
+      "sha256": "2ae83463edcfec256b79ce93716dcb40f289bacbe9e5e7a66cd00d0a31099d4b",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/114.dat"
+    },
+    {
+      "file": "扩展片段/114-start-波形.csv",
+      "bytes": 351164,
+      "sha256": "f7341d79d8577ef65b472222bc720228164e16d58465870be4ffc91c174eca23",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/114-start-参考.csv",
+      "bytes": 577,
+      "sha256": "d6a9e721e7d935000a9882b1fe9828319b936386d9adb69d60718b775e432926",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/114-focus-波形.csv",
+      "bytes": 352497,
+      "sha256": "ec6f6d83c51bed3f6084f0dc0172e2571d9c01a72f015a01dab42c793aa1632c",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/114-focus-参考.csv",
+      "bytes": 610,
+      "sha256": "b4d0a5bd676a4db921f54f201a4fafa8a21b7b69ea10e1e874c3557858a9e7c2",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/114-middle-波形.csv",
+      "bytes": 350566,
+      "sha256": "df8446d30a3a7e80bfd0a51adcda93151500478538d677fabedaa52f78677766",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/114-middle-参考.csv",
+      "bytes": 660,
+      "sha256": "b405a08fbbc7a7d9fa8f6c101287e81561ae1f3a172ae788cd6c131b47d3f12a",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/114-late-波形.csv",
+      "bytes": 350652,
+      "sha256": "d9d0838c99cd809ecee4f713051f507c969ddfc1addb7780af46d774fa7acb93",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/114-late-参考.csv",
+      "bytes": 745,
+      "sha256": "d4705d348c704ccaeca26f9d5f496d4d3c13900d786035162c6edef366ede3e6",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/115.hea",
+      "bytes": 126,
+      "sha256": "3212847a692bf3bc5e1dde0343d272e7d56735983276031420060d51d0cdd41c",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/115.hea"
+    },
+    {
+      "file": "原始记录/mitdb/115.atr",
+      "bytes": 3946,
+      "sha256": "4980667b19b7a637729d40762f071b483d69f5431db818cbddc9a8ae64cc4da2",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/115.atr"
+    },
+    {
+      "file": "原始记录/mitdb/115.dat",
+      "bytes": 1950000,
+      "sha256": "34185efe9889608c76ebfbf5a467d3457970c6d11b77a2bf81b94bcf46e07c41",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/115.dat"
+    },
+    {
+      "file": "扩展片段/115-start-波形.csv",
+      "bytes": 358931,
+      "sha256": "9c20a929a46850ff6c50b2d9bfe086d7a766d9e8b6ca92545e07848573180105",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/115-start-参考.csv",
+      "bytes": 679,
+      "sha256": "8cf8667be2abd9bbeac353208a78ae09e09fc78ef3f0df744a5e968a877fc1ca",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/115-focus-波形.csv",
+      "bytes": 353068,
+      "sha256": "590da61b78507679fd12dd55ca6600039c0b86aac4557f312fe8d97b7776f9b2",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/115-focus-参考.csv",
+      "bytes": 798,
+      "sha256": "800b03eb06e25c19c200cef42b4ef7d5fdf5e63fc694534ab819d3cd02d1a5c7",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/115-middle-波形.csv",
+      "bytes": 357800,
+      "sha256": "c1f36134815889be1f0a7b7fc49331f3e393b664594654b0f7f7138824ccecf4",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/115-middle-参考.csv",
+      "bytes": 694,
+      "sha256": "babbd4a3de11c87ee37542fe114521d34783f1024c7aadce4b22349bc5218acc",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/115-late-波形.csv",
+      "bytes": 358922,
+      "sha256": "63422fb0f81564e843d03cbb8b553cc284b4f078068d27e665a83b366db491ca",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/115-late-参考.csv",
+      "bytes": 630,
+      "sha256": "f0716cbd8f2eac809b17e013ff450d60fe94a7faf79a92d84701bab03667d66b",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/116.hea",
+      "bytes": 158,
+      "sha256": "5553273cafa68c106468ddfaa3bd1d6a30daec53cff1642d3592a20110b2edad",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/116.hea"
+    },
+    {
+      "file": "原始记录/mitdb/116.atr",
+      "bytes": 4858,
+      "sha256": "abd31e2c878073e67319d5a6fa34923fe117cca02e5c80318378405c853ccbef",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/116.atr"
+    },
+    {
+      "file": "原始记录/mitdb/116.dat",
+      "bytes": 1950000,
+      "sha256": "0ab38cfca76d816673213dcd570504bb3ab02ef76d51540fd7a6075bc580ad85",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/116.dat"
+    },
+    {
+      "file": "扩展片段/116-start-波形.csv",
+      "bytes": 358736,
+      "sha256": "9abad33e2e3eabef5422daa7929400548a4404b4f80879e287dd7549c1387272",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/116-start-参考.csv",
+      "bytes": 831,
+      "sha256": "55ec75bf160725bdfc416374ae6579dab80f5a7dd00daeff4dc04c2685bb98f0",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/116-focus-波形.csv",
+      "bytes": 358330,
+      "sha256": "288023d31676079685b1120bcb5777d37a42025e4f28e8ccd28ca1d419b603ec",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/116-focus-参考.csv",
+      "bytes": 847,
+      "sha256": "e5c6dbeb217773afb010e9276f864ba7ab0930e26f5f574795909b0f443a82d4",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/116-middle-波形.csv",
+      "bytes": 358773,
+      "sha256": "3ab7beddf7c16f6bc2a77bb8679180341711f730e82fde69dd8f4fa4cc307137",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/116-middle-参考.csv",
+      "bytes": 829,
+      "sha256": "fb8723f1c5d1108f75bfe0a90280221122069d3874c51e07e1be996f173cfeba",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/116-late-波形.csv",
+      "bytes": 358972,
+      "sha256": "d23c1fabdc7ee08f8f22971d54058054e492f1fe33c41106fd867e359a4d5da1",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/116-late-参考.csv",
+      "bytes": 879,
+      "sha256": "960c6c23fdea224e5d9dc8339eaef1ecbb98caf1bd0896908f85a0957ea8a1e7",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/117.hea",
+      "bytes": 127,
+      "sha256": "452e70b5eb3fe3ebc3fc61284f70b788dbf83bb98f951c2b0bb5f0b95156d06a",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/117.hea"
+    },
+    {
+      "file": "原始记录/mitdb/117.atr",
+      "bytes": 3090,
+      "sha256": "232beaacf4a4eb4b6d2f2242f01ecae3d2842be1dd0afe890037ae050f91ce63",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/117.atr"
+    },
+    {
+      "file": "原始记录/mitdb/117.dat",
+      "bytes": 1950000,
+      "sha256": "2ce7de6f20baf4cfef0369f9a13fa53784d18e2da78c11afa1e4c55e8ad1900e",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/117.dat"
+    },
+    {
+      "file": "扩展片段/117-start-波形.csv",
+      "bytes": 358429,
+      "sha256": "ad863fa3e817faea19554d0582768a7f1d19114aeb9cc639e58c7862038b5387",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/117-start-参考.csv",
+      "bytes": 543,
+      "sha256": "dce0b049f4a222f4e6738f339800a18efe3bffb1aee3ea94516102e9001dffc3",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/117-focus-波形.csv",
+      "bytes": 356366,
+      "sha256": "45267e270753998b164514714aaf57c90148b2434117d09e9c201ec65d0b3ff2",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/117-focus-参考.csv",
+      "bytes": 614,
+      "sha256": "332f5df813e0641e1b81ef4d8f325978456af74fbe47988489b235c80e21b4a8",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/117-middle-波形.csv",
+      "bytes": 358858,
+      "sha256": "ef65e090819b4e2d384cc021436a33e01f21a9bd5adf1f64d2488bd130c34073",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/117-middle-参考.csv",
+      "bytes": 561,
+      "sha256": "1923ee0e34f64752a41f64729b22b19b0c9e3c46d546d2d974061d68e949957d",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/117-late-波形.csv",
+      "bytes": 358895,
+      "sha256": "d35c23b79c885fb12a6da881c108bf85b4dbfcc7e803497ea65d9c3c88e440c4",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/117-late-参考.csv",
+      "bytes": 560,
+      "sha256": "a6f1f2bb78a5725702ba7921b912ed21942427c4d2fbf5a50e422972c8a20af1",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/121.hea",
+      "bytes": 150,
+      "sha256": "1838d38ff54fed9b831207761d7321682dad0b693f944e4c3a4e6388c46ca6ff",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/121.hea"
+    },
+    {
+      "file": "原始记录/mitdb/121.atr",
+      "bytes": 3774,
+      "sha256": "dbda472aa08eeb6bbbf775b8123e466a7ee57638caecd156407de3141c9fa71c",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/121.atr"
+    },
+    {
+      "file": "原始记录/mitdb/121.dat",
+      "bytes": 1950000,
+      "sha256": "679f374a7b2557fed04a4bc5648301ce9bdd38e5a4f13b2e63ebbcf7cb3fb482",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/121.dat"
+    },
+    {
+      "file": "扩展片段/121-start-波形.csv",
+      "bytes": 359054,
+      "sha256": "2742505e2024fb8eb6a5f9db49e3b181f885a606ab7253ca7faedc202803df53",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/121-start-参考.csv",
+      "bytes": 644,
+      "sha256": "69b615245c347137d8816d83de74a9dac1019b88587666703945170ab1a0aeec",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/121-focus-波形.csv",
+      "bytes": 359171,
+      "sha256": "334909412e6095fe89502ef80152e02a848ba949f55e6ece8489bf3a48d1c265",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/121-focus-参考.csv",
+      "bytes": 626,
+      "sha256": "e53a6d34b651413abc746c9afe8dfafbcb737fcd2aad2e974ea0cd6f0e1c9367",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/121-middle-波形.csv",
+      "bytes": 359071,
+      "sha256": "ebaaaa7aaf93f5cf5e6465c0f2f35702ba06ad8179171135632d506d8750dc1f",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/121-middle-参考.csv",
+      "bytes": 644,
+      "sha256": "09bcee715cb91f6435fd6ae02d6587b1aaf5e4e7c7f13cdc7ca470068ec8c4b4",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/121-late-波形.csv",
+      "bytes": 358524,
+      "sha256": "4a237481e5a72bbbd7d8a3fabccb7abae2ff1fd0af816510de7827e8e80e6e47",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/121-late-参考.csv",
+      "bytes": 747,
+      "sha256": "5335a19c57867bf45bb5e3c09495dfb91bd6e13b51aefc7b1bfdab5dd5e841fc",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/122.hea",
+      "bytes": 221,
+      "sha256": "b43ca64ed2c6e69d15def2c30f8cb2cbf25cb807f9530b1e7d5cfed2fd496f70",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/122.hea"
+    },
+    {
+      "file": "原始记录/mitdb/122.atr",
+      "bytes": 4970,
+      "sha256": "34966d92a94c72126253c0297407cff78e53be1f72c6814e28676bcda8be90de",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/122.atr"
+    },
+    {
+      "file": "原始记录/mitdb/122.dat",
+      "bytes": 1950000,
+      "sha256": "a700c794bfe23565603d75dc5706915f5436e522802d260e758683d11f5b9e13",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/122.dat"
+    },
+    {
+      "file": "扩展片段/122-start-波形.csv",
+      "bytes": 358627,
+      "sha256": "749744bf46cffc7dcd53c18653bcba2c5d5df141ec67459538525565a8f01c70",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/122-start-参考.csv",
+      "bytes": 930,
+      "sha256": "86134905e1a30250a3588b78e1a1697bf87ce16313f4b3a2ae6405dbf6f2f9e6",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/122-focus-波形.csv",
+      "bytes": 358547,
+      "sha256": "889567e5edb5e876cfe056bf4996eed4e37c4f6e932003decf61736123694ef9",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/122-focus-参考.csv",
+      "bytes": 982,
+      "sha256": "9949f11261182aad22b075d85560dcc079fc4c7c7fa74cf141cb7b38952f8cce",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/122-middle-波形.csv",
+      "bytes": 358567,
+      "sha256": "4961a9b509349e60d3cf4b7e4db6179d826f84b09ac7d8f4dd1fdce2514a97d8",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/122-middle-参考.csv",
+      "bytes": 879,
+      "sha256": "31787e1c51d05d526841637b35f087d14f36ecb22dd1d182640644d42e316488",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/122-late-波形.csv",
+      "bytes": 358572,
+      "sha256": "fa92d4e380a2ee517b30f163367181de9f76559888ff6f2c522f63d5b8a5c10a",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/122-late-参考.csv",
+      "bytes": 827,
+      "sha256": "c590ed5bb04abbd3e0eb76e40e656474dab9b566378497811aef35e2d07d07d7",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/123.hea",
+      "bytes": 183,
+      "sha256": "aab5351e9da6f4beb22392f1a469df4a9e4b8017fea820432cf7d1846244d094",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/123.hea"
+    },
+    {
+      "file": "原始记录/mitdb/123.atr",
+      "bytes": 3046,
+      "sha256": "061bfd2590fd9d6040d32741a19697491dedb65cbbc5b3865a5c50d49f52d709",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/123.atr"
+    },
+    {
+      "file": "原始记录/mitdb/123.dat",
+      "bytes": 1950000,
+      "sha256": "8a685a846b82d72aac4dd86171ad0fe5b19c0bd9ce51ddc1e6f015f73b2d8c3a",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/123.dat"
+    },
+    {
+      "file": "扩展片段/123-start-波形.csv",
+      "bytes": 358770,
+      "sha256": "17201895e35714340b27fc669763435f106e02bc88a2c19c4af5dda0deaea313",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/123-start-参考.csv",
+      "bytes": 508,
+      "sha256": "0bc93bf0358aa04c1f6e89819127860881fa3b27a26c37064f9243c0b044dbed",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/123-focus-波形.csv",
+      "bytes": 358772,
+      "sha256": "18def23eab85a45c0d0c95ec1ee4731825cd21ecba3b26bb416a0d2a8652f3b9",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/123-focus-参考.csv",
+      "bytes": 575,
+      "sha256": "5305fe2e0bfe07d7d5e694f8a839ceb86d22eca132d811b4dffae74e67f4b19a",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/123-middle-波形.csv",
+      "bytes": 358781,
+      "sha256": "a2de04dc1dd48c491c5d3e6f09123e968f9311a0d6a49fc758c944bab8019437",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/123-middle-参考.csv",
+      "bytes": 527,
+      "sha256": "a43ffe6ff1af229ac9871111ec86cf7a75bccb2dc0ed5cfbe800c48f71b6a796",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/123-late-波形.csv",
+      "bytes": 358781,
+      "sha256": "f0fab91208708113f6d40112c3ada562ea71aceb17f6e59938359c755df97508",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/123-late-参考.csv",
+      "bytes": 544,
+      "sha256": "46834fff84f8e8de3b19e952a5f0ca821d6d1a592c8ab9b56b1c52a7ae068717",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/124.hea",
+      "bytes": 219,
+      "sha256": "2200f917fe7a1fa817b79069a274d3291a6fa66289521af5e7d38edeb3e82bce",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/124.hea"
+    },
+    {
+      "file": "原始记录/mitdb/124.atr",
+      "bytes": 3360,
+      "sha256": "f9c8cac368f1f6ba8895ae47f5771c82597374c1e6b030385ca2eb186454677c",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/124.atr"
+    },
+    {
+      "file": "原始记录/mitdb/124.dat",
+      "bytes": 1950000,
+      "sha256": "296988e49d2653eb499ad0b17c46826b4296b7eaf94df3f76f1ba2dcdf6bc48b",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/124.dat"
+    },
+    {
+      "file": "扩展片段/124-start-波形.csv",
+      "bytes": 358824,
+      "sha256": "c09a6736c68ddd31368f68d3497b0dbfe4f1408208488cdbb71797951c7d7f4e",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/124-start-参考.csv",
+      "bytes": 544,
+      "sha256": "57262edd9ad0450f6eda22a3ec76724abdea7321093f874e8faa4bf298f7797c",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/124-focus-波形.csv",
+      "bytes": 357505,
+      "sha256": "300f2d7f580324ae81d4b913708380d25dd72506b97fbb452082b9447599fe2e",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/124-focus-参考.csv",
+      "bytes": 627,
+      "sha256": "e43ed46aa10094f6ca2707a728795413ed30af391ce54a3af9c49938db320313",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/124-middle-波形.csv",
+      "bytes": 358794,
+      "sha256": "3ac9cef70465aa5c0c15e3fcb44e510d910731a50f509776532bbacab55bdf02",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/124-middle-参考.csv",
+      "bytes": 575,
+      "sha256": "7bc9eb336d9bc56bc4730152edc926c46efc408810be46ef0cabc2583ea07891",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/124-late-波形.csv",
+      "bytes": 358229,
+      "sha256": "1b923ba23a116121a16cc98d77a082c04090e08422eda14c5997317220fae122",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/124-late-参考.csv",
+      "bytes": 660,
+      "sha256": "623b83608533ae2978f56d9a9c6370203e56d45ab6cdc29232ac9a5848ba1c8c",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/200.hea",
+      "bytes": 306,
+      "sha256": "9e0c2ff5b790cf624deab0ccb8a9f211a9e29a748d8197da3c1ee7c5b596b40c",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/200.hea"
+    },
+    {
+      "file": "原始记录/mitdb/200.atr",
+      "bytes": 8114,
+      "sha256": "f9624a11696760427d75314a78c31f89ca3c446af855890c8f8b66cddd8b3a3f",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/200.atr"
+    },
+    {
+      "file": "原始记录/mitdb/200.dat",
+      "bytes": 1950000,
+      "sha256": "a9e203b3807b9fcd3647cde03444437cb8eec7f5128a8eb413edafb394272e0f",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/200.dat"
+    },
+    {
+      "file": "扩展片段/200-start-波形.csv",
+      "bytes": 345147,
+      "sha256": "f577d6d6c1ba92cb4eb6f81e6fde6ef897216e71aaf03b5dbcb2b603a8c1cc57",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/200-start-参考.csv",
+      "bytes": 931,
+      "sha256": "d8eb23a0e765eaee685f5d8274961d8cb4a9f71d9853cbb22c96fa1f3e3cc547",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/200-focus-波形.csv",
+      "bytes": 345690,
+      "sha256": "9774f992e4b85179edd10b11de337d955928c39bf8639c43c244861fcec520ce",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/200-focus-参考.csv",
+      "bytes": 933,
+      "sha256": "9797e37895b68c7854dbeda63844e1bd72c323c3efee628316f4e79684fb6c1a",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/200-middle-波形.csv",
+      "bytes": 350010,
+      "sha256": "09fc2db86616d37c62a4bdfdd84d208ebfe70e26827f802addedf5be558d7cda",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/200-middle-参考.csv",
+      "bytes": 983,
+      "sha256": "69728377c6568d58822723a82ae268ae8a3cbda6c4f0f68bc2daf043c1099920",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/200-late-波形.csv",
+      "bytes": 345240,
+      "sha256": "f283b5781bc6f29d8391a2903052f1ab68c136350628f482d3282724f689e847",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/200-late-参考.csv",
+      "bytes": 832,
+      "sha256": "2cf35f4b9cf118a60e6b6be38995b8ab07dc48948c0bbdf535744c488af104b5",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/201.hea",
+      "bytes": 284,
+      "sha256": "dba34d6252879af28c1d10cde200989a4f6507d98df4395f5cba5f81af5b7e5a",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/201.hea"
+    },
+    {
+      "file": "原始记录/mitdb/201.atr",
+      "bytes": 4322,
+      "sha256": "df1276b6c6952b177ec6eea2be3edc7a96888454107a3ee56be880b0afaf6f35",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/201.atr"
+    },
+    {
+      "file": "原始记录/mitdb/201.dat",
+      "bytes": 1950000,
+      "sha256": "16610ae46eff900794597503d15af4572a8b1518f18dbed2843b7e68c81f3898",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/201.dat"
+    },
+    {
+      "file": "扩展片段/201-start-波形.csv",
+      "bytes": 358456,
+      "sha256": "e0078fec3fb825ca9164fb4393b4b752b6443f4a2f4ba7540df853bcb07e0698",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/201-start-参考.csv",
+      "bytes": 933,
+      "sha256": "ac122b6c12a36fc431e8a7d10a0291941211f070160252f9cd8b5af1c72ce2fc",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/201-focus-波形.csv",
+      "bytes": 357285,
+      "sha256": "44e90d6d6cd2af64be984b581ffb89b2d27753b7262a169c76439d156f4f33bc",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/201-focus-参考.csv",
+      "bytes": 558,
+      "sha256": "89b58e129537c7bc9929fb97dd863abc226352c2b2c2fdbff2841acfc3078196",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/201-middle-波形.csv",
+      "bytes": 357469,
+      "sha256": "5a504fc8e71fe0aafbcca3ca84d7b05c7031d9ad135427b29057e6703cdd2841",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/201-middle-参考.csv",
+      "bytes": 560,
+      "sha256": "31235d3d29bbf70b42f41735260fe6d32299377c78e3429905881814a81a8202",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/201-late-波形.csv",
+      "bytes": 357550,
+      "sha256": "3f1df5cf76d553e8b8840efc0204932c582bf1537b35183ff053aa6415cbbed5",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/201-late-参考.csv",
+      "bytes": 965,
+      "sha256": "c72f5b2e36d6e412a603242a0ed11b8ffd87baf56c7e0005567b25d5a2141250",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/202.hea",
+      "bytes": 277,
+      "sha256": "6822216d1bc51f7014637c53e543cdc3863fea4ee3fec3aa99fb0762aece0cba",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/202.hea"
+    },
+    {
+      "file": "原始记录/mitdb/202.atr",
+      "bytes": 4388,
+      "sha256": "16d59e44564844c39a648164580a69e71f1657e951e6ad121b64eb1a11db037d",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/202.atr"
+    },
+    {
+      "file": "原始记录/mitdb/202.dat",
+      "bytes": 1950000,
+      "sha256": "0c990e4142de6be898de4b21bd6e6705cd567e5d97cb731a994dc5aee9c7142d",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/202.dat"
+    },
+    {
+      "file": "扩展片段/202-start-波形.csv",
+      "bytes": 345872,
+      "sha256": "7e5b354b1d5c62d96f7583829e2128dfaae9c9d7bf943d12a055e8b0e07bb941",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/202-start-参考.csv",
+      "bytes": 578,
+      "sha256": "a78c6d137c06479eb58e282712d21c4ead3f695aa4782a4075902112c50dd8b1",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/202-focus-波形.csv",
+      "bytes": 346097,
+      "sha256": "2752111861aa07e393b59aaeef8d850ba154bb39530e29d047ff608ca64229f8",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/202-focus-参考.csv",
+      "bytes": 696,
+      "sha256": "bd3416d539129559dca50970f4930fe482ad19200d03d9dd7b59a417493b6763",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/202-middle-波形.csv",
+      "bytes": 346277,
+      "sha256": "f6c5f9e90aa8ced793308ec7c9b43ed4c3fbb4499fd75e5faffdf3251f527ba4",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/202-middle-参考.csv",
+      "bytes": 595,
+      "sha256": "ecdae46bb6f56b65f3eb711a0898afb32dc2e598ab8d9eb01a0778a33e15ef0f",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/202-late-波形.csv",
+      "bytes": 346840,
+      "sha256": "788812213961fca0ff6c4a7ef5f94771538e7dfdb85bd066e8d364014be45ed9",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/202-late-参考.csv",
+      "bytes": 945,
+      "sha256": "6e6afb4825a19151b216753365a8bebe390d1aff1528cca04b0eb23e177dc7ad",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/203.hea",
+      "bytes": 423,
+      "sha256": "25b3a3107dd00221b245ef5c23ffdfbd07caaf58e2cf377734f3a947361b26a5",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/203.hea"
+    },
+    {
+      "file": "原始记录/mitdb/203.atr",
+      "bytes": 7094,
+      "sha256": "2573f948e54a538983a44bf946e3e61cdda60e898b4c65ca8559b57c4877c706",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/203.atr"
+    },
+    {
+      "file": "原始记录/mitdb/203.dat",
+      "bytes": 1950000,
+      "sha256": "5ba7d2237fc838438efd8bb0a3baeffc5de2e70c76e3ab7e401e811ad82f43e0",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/203.dat"
+    },
+    {
+      "file": "扩展片段/203-start-波形.csv",
+      "bytes": 348532,
+      "sha256": "09578a1c18f2dc971b7ce569f33e0ae190484a4c7ff24551c0728db4da5c0d5e",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/203-start-参考.csv",
+      "bytes": 1044,
+      "sha256": "91d86798638dcb93bfee4b8ffde0d1327191b87cafba97877b78f05ccd48f990",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/203-focus-波形.csv",
+      "bytes": 349111,
+      "sha256": "3a0843821324e37366baf806ba18e39cdc455e2467f996ae72c1b11dbbc63595",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/203-focus-参考.csv",
+      "bytes": 1091,
+      "sha256": "2415ac31cae4ebf9f844e61011a20b0601f0f9293d101cc8c99631c49254f3ca",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/203-middle-波形.csv",
+      "bytes": 347576,
+      "sha256": "56b6a110bed290fb3e46e4e2618e15f442428ebcecd65ae188a31a42a588e225",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/203-middle-参考.csv",
+      "bytes": 1099,
+      "sha256": "53fd1ec2a86c007ba53d6868749d5f13a1d61bae52653461216f60309cda7f4f",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/203-late-波形.csv",
+      "bytes": 346225,
+      "sha256": "53dfea33eaea62ed5cde90bb444ddd85bc58a3fd4164333bb91ab3ca98de2eae",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/203-late-参考.csv",
+      "bytes": 930,
+      "sha256": "e4f0caefc7faa9acde3e39ff7bf7bb8e12cb23858d3d499c8a45319bc9b3b6c4",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/205.hea",
+      "bytes": 222,
+      "sha256": "739f76bbcbbfdad1f260a043a5f7106f6e912894065b15ea75bee42af0380a2a",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/205.hea"
+    },
+    {
+      "file": "原始记录/mitdb/205.atr",
+      "bytes": 5436,
+      "sha256": "0ae55e31175b9ba36e09c3b556b15e3e70f254936a2634d5ff341dfb86a74ea9",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/205.atr"
+    },
+    {
+      "file": "原始记录/mitdb/205.dat",
+      "bytes": 1950000,
+      "sha256": "8a513c39e6d9a1d732de0b3909a87aa1fcfd4bd55ab5f59a5b810967d252af36",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/205.dat"
+    },
+    {
+      "file": "扩展片段/205-start-波形.csv",
+      "bytes": 358831,
+      "sha256": "130162e14634002a93ff1387b75aec68f603d781bea0327b9d986e658a60fcd0",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/205-start-参考.csv",
+      "bytes": 931,
+      "sha256": "30a20386c00e0e2ff9a30984c385da2d1c9d27b41e839688b45ad5189ebd0595",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/205-focus-波形.csv",
+      "bytes": 357002,
+      "sha256": "0425a7f4f25b97bdbd06cdf53236abaf86ceace4e1869000a54b8647c992c4df",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/205-focus-参考.csv",
+      "bytes": 1015,
+      "sha256": "95f7c3ddf698b9dc36c638f066b048a3904314c767b1c2fd4526ed968afbf72b",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/205-middle-波形.csv",
+      "bytes": 358571,
+      "sha256": "65115628c7abb1ae869eac51c27841dcc5e4af413f75856bee8736624a396906",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/205-middle-参考.csv",
+      "bytes": 964,
+      "sha256": "d6c24a386d31d72eedc786b649ce4a002112c203cd753224ef34664434d220bc",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/205-late-波形.csv",
+      "bytes": 358534,
+      "sha256": "4f2d513e6c1a0409542e044019a1e2f304cb5ccc88d2b9d1d7abd7d3ca627077",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/205-late-参考.csv",
+      "bytes": 863,
+      "sha256": "aef1bf780128d7ea0d8a8da49c0195b8c565935e88282aab43a9520af1841665",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/209.hea",
+      "bytes": 157,
+      "sha256": "9ac1abedc17f898bf6a1db9c64c38ccf4f065ebc3989ee7740f4c0796655e590",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/209.hea"
+    },
+    {
+      "file": "原始记录/mitdb/209.atr",
+      "bytes": 6288,
+      "sha256": "c0697b176e7caf49e34f93e28eaeeff7167e2de380a8698f6cb3fb3a5fcb1c84",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/209.atr"
+    },
+    {
+      "file": "原始记录/mitdb/209.dat",
+      "bytes": 1950000,
+      "sha256": "e2516dd126ea85529d9a0e8442fef5d880a492d41f0692a76e648c8437f15c5f",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/209.dat"
+    },
+    {
+      "file": "扩展片段/209-start-波形.csv",
+      "bytes": 346649,
+      "sha256": "47919713403d31ebc7a4bc1df8f9e951f954bfc77f94f03eddbfb20029dc7082",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/209-start-参考.csv",
+      "bytes": 965,
+      "sha256": "c0e6338b1cd534ac1f57947c80659cfe787f49840a943e54068e6fcf18c9c924",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/209-focus-波形.csv",
+      "bytes": 346961,
+      "sha256": "a1b99428ee9cb4244527b6be371fc11b6e722053fda43377a0858ed5b6f60f4b",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/209-focus-参考.csv",
+      "bytes": 1047,
+      "sha256": "13fe483b912915dd98115a4325ec6241dc0339b4c9dc8fed7362f4bba9f25617",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/209-middle-波形.csv",
+      "bytes": 346405,
+      "sha256": "65e3ec577726d4108abc8317e874b9101a4c4d5a3304a1052bf4470337482dfe",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/209-middle-参考.csv",
+      "bytes": 1016,
+      "sha256": "828006580ee269b506e4c4bc791918293e3568538725049c0d24a6bf11ad9c09",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/209-late-波形.csv",
+      "bytes": 346905,
+      "sha256": "8b46566f7445d24441411af53549c0ece25d005f5c73d13283759f0b977bbe63",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/209-late-参考.csv",
+      "bytes": 1051,
+      "sha256": "b41edb61b71f8b9615e3fc68cfaa125d5177e21c6a3b398bbcc35a1ad38e2405",
+      "derived": true
+    },
+    {
+      "file": "原始记录/mitdb/223.hea",
+      "bytes": 258,
+      "sha256": "bbd414e57b6eafa53204fb7eeb1212c9d47f598f36e8838b103bfb68a316ca85",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/223.hea"
+    },
+    {
+      "file": "原始记录/mitdb/223.atr",
+      "bytes": 5468,
+      "sha256": "beaa5cb3eb5fb64a5f9e1dfcac9297f9564b379c9c354cbf8f9f927d9b81ccf1",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/223.atr"
+    },
+    {
+      "file": "原始记录/mitdb/223.dat",
+      "bytes": 1950000,
+      "sha256": "1d42aa9e13f7349287ae5f0f00b40078c01aadd39e2cad1001ab42d3b7484594",
+      "comparedWithOfficialSha256": true,
+      "source": "https://physionet.org/files/mitdb/1.0.0/223.dat"
+    },
+    {
+      "file": "扩展片段/223-start-波形.csv",
+      "bytes": 358502,
+      "sha256": "5f77ab0caaa338f631405b8aedd13a0e2b2f73b910ee84345bc66edc8a45359f",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/223-start-参考.csv",
+      "bytes": 848,
+      "sha256": "6e3d9e6bf643ec9b94325fc1406c4823c9962cbd7e9ac3e426aed3aa2d2c4b56",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/223-focus-波形.csv",
+      "bytes": 352728,
+      "sha256": "b68263c3d67e5e1d03052379b60e2143965e418fe9932a65b7feacfccaea3511",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/223-focus-参考.csv",
+      "bytes": 1150,
+      "sha256": "9ad16f612fa19cf5166a93a5fc3f50841e59b0460a180735c69b3e042f0439fe",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/223-middle-波形.csv",
+      "bytes": 358197,
+      "sha256": "4467177ea5e53ce1d6081525d23f1ba2d9adbd1c830c635625239ae76c86e740",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/223-middle-参考.csv",
+      "bytes": 914,
+      "sha256": "782e9d7dcec3dfcefa9862c910832aa1c10988f293fd58a96d2cbbd3c1078282",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/223-late-波形.csv",
+      "bytes": 357414,
+      "sha256": "3d37d96fd14c3ba4ec17be3ca8461ba115c8ab6c956d52d8f44335e3d3af684b",
+      "derived": true
+    },
+    {
+      "file": "扩展片段/223-late-参考.csv",
+      "bytes": 928,
+      "sha256": "fd1f24bbc5b7fb7c135bfabb421f5177b238d193d6827d2e7a0eabb2efb27c24",
+      "derived": true
+    }
+  ]
+}

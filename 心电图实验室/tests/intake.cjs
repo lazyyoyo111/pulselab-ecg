@@ -1,0 +1,96 @@
+const {chromium}=require(process.env.PULSE_PLAYWRIGHT||'playwright');
+const pdfFixture=require("./pdf-fixture.cjs");
+const assert=require("node:assert/strict");
+const {pathToFileURL}=require("url");
+const path=require("path");
+(async()=>{
+ const b=await chromium.launch({headless:true,executablePath:process.env.PULSE_BROWSER,chromiumSandbox:true,args:["--enable-unsafe-swiftshader"]});
+ try{
+ const workers=[];
+ const fakeWorker=[];
+ let acceptDialog=true;
+ const p=await b.newPage({viewport:{width:1380,height:930},offline:true});
+ p.setDefaultTimeout(12000);
+ p.on("dialog",dialog=>acceptDialog?dialog.accept():dialog.dismiss());
+ p.on("worker",worker=>workers.push(worker.url()));
+ p.on("pageerror",e=>console.log(e.message.slice(0,150)));
+ p.on("console",m=>{if(/fake worker/i.test(m.text()))fakeWorker.push(m.text())});
+ await p.goto(pathToFileURL(path.resolve("index.html")).href+"#import");
+ const shoot=async name=>{if(process.env.PULSE_QA_DIR)await p.screenshot({path:process.env.PULSE_QA_DIR+"/"+name+".png",fullPage:true})};
+ await p.click("#runDemo");await p.evaluate(()=>window.scrollTo(0,0));await shoot("心电分析");
+ await p.check("#editPeak");
+ await p.locator("#importWave").click({position:{x:85,y:48}});
+ await p.waitForSelector("#undoPeak:enabled");await p.click("#undoPeak");await p.waitForSelector("#undoPeak:disabled");
+ await p.emulateMedia({media:"print"});
+ assert.ok(await p.locator("#summaryText").isVisible());
+ await p.emulateMedia({media:"screen"});
+ const upload=async(name,mimeType,buffer)=>p.setInputFiles("#uploadECG",{name,mimeType,buffer});
+ await p.setInputFiles("#uploadECG","../可上传心电图-MIT-BIH-100.png");
+ await p.waitForTimeout(700);
+ console.log(await p.textContent("#inStatus"),await p.textContent("#finalNote"));
+ await p.waitForSelector("#savePDF:enabled");
+ await p.click("#redact-image");
+ await p.locator("#paper").scrollIntoViewIfNeeded();
+ const paperBox=await p.locator("#paper").boundingBox();
+ await p.mouse.move(paperBox.x+5,paperBox.y+5);await p.mouse.down();
+ await p.mouse.move(paperBox.x+45,paperBox.y+35);await p.mouse.up();
+ assert.match(await p.textContent("#redact-note"),/已遮盖 1/);
+ assert.ok(await p.locator("#paper").evaluate(c=>c.getContext("2d").getImageData(
+   Math.floor(20*c.width/c.clientWidth),Math.floor(20*c.height/c.clientHeight),1,1).data.slice(0,3).every(n=>n===0)));
+ const [file]=await Promise.all([p.waitForEvent("download"),p.click("#savePDF")]);
+ assert.ok((await file.suggestedFilename()).endsWith(".pdf"));
+ await shoot("自动分析");
+ const blank=await p.evaluate(()=>{const c=document.createElement("canvas");c.width=840;c.height=600;return c.toDataURL()});
+ await upload("empty.png","image/png",Buffer.from(blank.split(",")[1],"base64"));
+ await p.waitForSelector("#retry");
+ assert.ok(await p.isHidden("#outcome"));
+ await upload("notes.pdf","application/pdf",pdfFixture(["Annual meeting notes"]));
+ await p.waitForSelector("#retry");assert.ok(await p.isDisabled("#savePDF"));
+ await upload("flat.csv","text/csv",Buffer.from(["time_ms,II",...Array.from({length:500},(_,i)=>i*10+",0")].join("\n")));
+ await p.waitForSelector("#retry");
+ assert.ok(await p.isDisabled("#savePDF"));
+ await upload("test.csv","text/csv",Buffer.from(["time_ms,"+Array.from({length:12},(_,i)=>"x"+i+"_uV").join(","),...Array.from({length:3000},(_,i)=>[i*4,...Array(12).fill(i%250===40?1000:0)].join(","))].join("\n")));
+ await p.waitForSelector("#summaryStats strong");
+ assert.equal(await p.locator("#leadPick option").count(),12);
+ assert.equal(await p.locator("#summaryStats strong").first().textContent(),"60");
+ const workersBefore=workers.length;
+ await upload("test.pdf","application/pdf",pdfFixture(["HR 72 PR 142 QRS 92 QT/QTc 345/380 QRS Axis 50","HR 80"]));
+ await p.waitForTimeout(1200);console.log(await p.textContent("#inStatus"));
+ assert.deepEqual(fakeWorker,[]);
+ assert.ok(workers.slice(workersBefore).some(url=>url.startsWith("blob:")), "PDF parsing starts a real worker on the offline file route");
+ assert.deepEqual(await p.locator("#values input").evaluateAll(ns=>ns.map(n=>n.value)),["72","142","92","345","380","50"]);
+ assert.match(await p.textContent("#finalNote"),/自动提取/);
+ await p.check("#confirmValues");await p.click("#readValues");assert.match(await p.textContent("#readingResult"),/Bazett/);
+ await p.selectOption("#pdfPages","2");await p.waitForFunction(()=>document.querySelector("#values input").value==="80");
+ const url=await p.evaluate(()=>{
+  const c=document.createElement("canvas");c.width=1200;c.height=240;
+  const g=c.getContext("2d");g.fillStyle="white";g.fillRect(0,0,1200,240);
+  const x=PulseIntakeDemo("100").leads[0];
+  g.beginPath();for(let i=0;i<1200;i++)g.lineTo(i,118-95*x[Math.round(i*1.5)]);
+  g.strokeStyle="black";g.lineWidth=2;g.stroke();return c.toDataURL();
+ });
+ await upload("test.png","image/png",Buffer.from(url.split(",")[1],"base64"));await p.waitForFunction(()=>document.getElementById("paper").width===1200);
+ await p.waitForSelector("#outcome");
+ assert.match(await p.textContent("#finalNote"),/时标/);
+ await p.locator("#paper").scrollIntoViewIfNeeded();const a=await p.locator("#paper").boundingBox();
+ await p.mouse.move(a.x+1,a.y+1);await p.mouse.down();await p.mouse.move(a.x+a.width-2,a.y+a.height-2);await p.mouse.up();
+ await p.fill("#seconds","5");await p.click("#extractTrace");console.log(await p.textContent("#traceNote"));
+ await p.click("#acceptTrace");await p.waitForSelector("#summaryStats strong");console.log(await p.textContent("#summaryText"));
+ acceptDialog=false;await p.click("#erase");assert.equal(await p.locator("#waveReport").isVisible(),true);
+ acceptDialog=true;await p.click("#erase");assert.equal(await p.locator("#waveReport").isVisible(),false);
+ await p.goto(pathToFileURL(path.resolve("index.html")).href+"#atlas");
+ await p.click(".atlas-actions a.primary");
+ await p.waitForSelector("#waveReport");
+ assert.equal(await p.locator("#leadPick option").count(),12);
+ const [twelve]=await Promise.all([p.waitForEvent("download"),p.click("#savePDF")]);
+ const pdfBody=require("fs").readFileSync(await twelve.path()).toString("latin1");
+ assert.match(pdfBody,/\/Type \/Pages \/Count [3-9]/);
+ await p.click("#erase");
+ await p.click("#runDemo");
+ for(const width of [320,390,768,1024,1280]){
+  await p.setViewportSize({width,height:800});await p.waitForTimeout(160);
+  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"width "+width);
+ }
+ }finally{await b.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
+
